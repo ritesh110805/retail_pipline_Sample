@@ -1,0 +1,5 @@
+2026-06-25 20:34:07,581 - INFO - Starting retail pipeline
+2026-06-25 20:34:07,841 - INFO - Dropped 47 duplicate rows
+2026-06-25 20:34:07,889 - INFO - Cleaned sales data retained 934 rows
+2026-06-25 20:34:08,085 - INFO - Wrote merged dataset to SQLite database
+2026-06-25 20:34:14,152 - INFO - Pipeline completed successfully

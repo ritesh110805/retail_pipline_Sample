@@ -1,0 +1,16 @@
+product_id,product_name,category,price
+P001,Dell Inspiron Laptop,Electronics,55000
+P002,Samsung Galaxy Smartphone,Electronics,28000
+P003,Boat Wireless Headphones,Accessories,2500
+P004,Apple Smart Watch,Wearables,35000
+P005,Lenovo Tablet,Electronics,22000
+P006,Logitech Keyboard,Accessories,1800
+P007,HP Wireless Mouse,Accessories,1200
+P008,Canon Inkjet Printer,Electronics,8500
+P009,JBL Bluetooth Speaker,Accessories,4500
+P010,Sony Digital Camera,Electronics,42000
+P011,Mi Power Bank,Accessories,1500
+P012,SanDisk Pendrive 64GB,Storage,800
+P013,WD External Hard Disk 1TB,Storage,4500
+P014,Acer Gaming Monitor,Electronics,18000
+P015,Epson Scanner,Electronics,7500

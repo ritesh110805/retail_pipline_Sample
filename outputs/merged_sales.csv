@@ -1,0 +1,935 @@
+sale_id,store_id,product_id,quantity,sale_date,amount,product_name,category,price,store_name,city,region,total_revenue
+1001,S001,P011,2.0,2025-01-04,10012.0,Mi Power Bank,Accessories,1500,RetailMart Jaipur,Jaipur,North,3000.0
+1002,S001,P004,4.0,2025-01-18,8716.0,Apple Smart Watch,Wearables,35000,RetailMart Jaipur,Jaipur,North,140000.0
+1003,S001,P011,9.0,2025-01-12,66708.0,Mi Power Bank,Accessories,1500,RetailMart Jaipur,Jaipur,North,13500.0
+1004,S001,P001,1.0,2025-01-12,4082.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Jaipur,Jaipur,North,55000.0
+1005,S001,P004,9.0,2025-03-19,8406.0,Apple Smart Watch,Wearables,35000,RetailMart Jaipur,Jaipur,North,315000.0
+1006,S001,P009,0.0,2025-03-25,37712.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Jaipur,Jaipur,North,0.0
+1007,S001,P007,4.0,2025-02-27,20228.0,HP Wireless Mouse,Accessories,1200,RetailMart Jaipur,Jaipur,North,4800.0
+1008,S001,P013,1.0,2025-01-21,7424.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,4500.0
+1009,S001,P006,5.0,2025-01-20,20135.0,Logitech Keyboard,Accessories,1800,RetailMart Jaipur,Jaipur,North,9000.0
+1010,S001,P013,6.0,2025-01-14,12114.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,27000.0
+1011,S001,P007,2.0,2025-02-15,12270.0,HP Wireless Mouse,Accessories,1200,RetailMart Jaipur,Jaipur,North,2400.0
+1012,S001,P010,5.0,2025-01-06,40135.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,210000.0
+1014,S001,P009,5.0,2025-03-22,32125.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Jaipur,Jaipur,North,22500.0
+1015,S001,P010,4.0,2025-01-09,5000.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,168000.0
+1016,S001,P011,4.0,2025-02-07,7228.0,Mi Power Bank,Accessories,1500,RetailMart Jaipur,Jaipur,North,6000.0
+1017,S001,P014,4.0,2025-01-13,26908.0,Acer Gaming Monitor,Electronics,18000,RetailMart Jaipur,Jaipur,North,72000.0
+1018,S001,P005,8.0,2025-03-23,51816.0,Lenovo Tablet,Electronics,22000,RetailMart Jaipur,Jaipur,North,176000.0
+1020,S001,P011,5.0,2025-03-31,8345.0,Mi Power Bank,Accessories,1500,RetailMart Jaipur,Jaipur,North,7500.0
+1021,S001,P010,3.0,2025-03-10,13530.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,126000.0
+1022,S001,P003,8.0,2025-02-18,39376.0,Boat Wireless Headphones,Accessories,2500,RetailMart Jaipur,Jaipur,North,20000.0
+1023,S001,P015,9.0,2025-01-29,52317.0,Epson Scanner,Electronics,7500,RetailMart Jaipur,Jaipur,North,67500.0
+1024,S001,P014,1.0,2025-01-30,1025.0,Acer Gaming Monitor,Electronics,18000,RetailMart Jaipur,Jaipur,North,18000.0
+1025,S001,P013,6.0,2025-02-21,29316.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,27000.0
+1026,S001,P002,4.0,2025-03-14,22620.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Jaipur,Jaipur,North,112000.0
+1027,S001,P004,8.0,2025-02-20,64136.0,Apple Smart Watch,Wearables,35000,RetailMart Jaipur,Jaipur,North,280000.0
+1028,S001,P003,5.0,2025-01-18,22700.0,Boat Wireless Headphones,Accessories,2500,RetailMart Jaipur,Jaipur,North,12500.0
+1029,S001,P012,0.0,2025-03-10,43236.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Jaipur,Jaipur,North,0.0
+1030,S001,P012,10.0,2025-02-24,70430.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Jaipur,Jaipur,North,8000.0
+1031,S001,P006,4.0,2025-01-18,35392.0,Logitech Keyboard,Accessories,1800,RetailMart Jaipur,Jaipur,North,7200.0
+1032,S001,P008,2.0,2025-01-07,4592.0,Canon Inkjet Printer,Electronics,8500,RetailMart Jaipur,Jaipur,North,17000.0
+1033,S001,P003,3.0,2025-03-29,22248.0,Boat Wireless Headphones,Accessories,2500,RetailMart Jaipur,Jaipur,North,7500.0
+1034,S001,P010,2.0,2025-02-19,13504.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,84000.0
+1035,S001,P010,8.0,2025-03-09,36952.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,336000.0
+1036,S001,P009,1.0,2025-03-29,2376.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Jaipur,Jaipur,North,4500.0
+1037,S001,P011,9.0,2025-02-04,54657.0,Mi Power Bank,Accessories,1500,RetailMart Jaipur,Jaipur,North,13500.0
+1038,S001,P002,5.0,2025-02-25,15455.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Jaipur,Jaipur,North,140000.0
+1040,S001,P013,3.0,2025-03-06,6729.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,13500.0
+1041,S001,P014,5.0,2025-03-23,44085.0,Acer Gaming Monitor,Electronics,18000,RetailMart Jaipur,Jaipur,North,90000.0
+1042,S001,P010,4.0,2025-01-20,26504.0,Sony Digital Camera,Electronics,42000,RetailMart Jaipur,Jaipur,North,168000.0
+1043,S001,P013,3.0,2025-03-11,27567.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,13500.0
+1044,S001,P015,1.0,2025-03-18,5810.0,Epson Scanner,Electronics,7500,RetailMart Jaipur,Jaipur,North,7500.0
+1045,S001,P008,1.0,2025-01-15,6447.0,Canon Inkjet Printer,Electronics,8500,RetailMart Jaipur,Jaipur,North,8500.0
+1046,S001,P015,5.0,2025-01-31,7245.0,Epson Scanner,Electronics,7500,RetailMart Jaipur,Jaipur,North,37500.0
+1047,S001,P004,10.0,2025-01-11,19030.0,Apple Smart Watch,Wearables,35000,RetailMart Jaipur,Jaipur,North,350000.0
+1048,S001,P012,8.0,2025-01-09,73816.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Jaipur,Jaipur,North,6400.0
+1049,S001,P013,3.0,2025-01-17,24861.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Jaipur,Jaipur,North,13500.0
+1050,S001,P009,3.0,2025-02-03,27435.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Jaipur,Jaipur,North,13500.0
+1051,S002,P014,10.0,2025-02-24,39700.0,Acer Gaming Monitor,Electronics,18000,RetailMart Delhi,Delhi,North,180000.0
+1052,S002,P015,9.0,2025-03-30,34155.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,67500.0
+1053,S002,P012,5.0,2025-02-21,33090.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Delhi,Delhi,North,4000.0
+1054,S002,P008,9.0,2025-02-27,22338.0,Canon Inkjet Printer,Electronics,8500,RetailMart Delhi,Delhi,North,76500.0
+1055,S002,P004,4.0,2025-01-09,24156.0,Apple Smart Watch,Wearables,35000,RetailMart Delhi,Delhi,North,140000.0
+1056,S002,P001,10.0,2025-03-12,42700.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Delhi,Delhi,North,550000.0
+1057,S002,P010,4.0,2025-01-01,6652.0,Sony Digital Camera,Electronics,42000,RetailMart Delhi,Delhi,North,168000.0
+1058,S002,P012,0.0,2025-01-30,1604.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Delhi,Delhi,North,0.0
+1059,S002,P015,1.0,2025-02-12,1660.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,7500.0
+1060,S002,P009,4.0,2025-02-05,33812.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Delhi,Delhi,North,18000.0
+1061,S002,P004,9.0,2025-01-17,88695.0,Apple Smart Watch,Wearables,35000,RetailMart Delhi,Delhi,North,315000.0
+1062,S002,P010,8.0,2025-02-01,65992.0,Sony Digital Camera,Electronics,42000,RetailMart Delhi,Delhi,North,336000.0
+1063,S002,P013,7.0,2025-01-25,14315.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Delhi,Delhi,North,31500.0
+1064,S002,P002,7.0,2025-02-15,52073.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Delhi,Delhi,North,196000.0
+1065,S002,P007,8.0,2025-01-07,16896.0,HP Wireless Mouse,Accessories,1200,RetailMart Delhi,Delhi,North,9600.0
+1066,S002,P001,7.0,2025-02-13,16030.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Delhi,Delhi,North,385000.0
+1067,S002,P004,4.0,2025-01-25,37144.0,Apple Smart Watch,Wearables,35000,RetailMart Delhi,Delhi,North,140000.0
+1068,S002,P008,3.0,2025-02-24,10518.0,Canon Inkjet Printer,Electronics,8500,RetailMart Delhi,Delhi,North,25500.0
+1069,S002,P005,8.0,2025-02-01,13880.0,Lenovo Tablet,Electronics,22000,RetailMart Delhi,Delhi,North,176000.0
+1070,S002,P008,9.0,2025-01-13,11952.0,Canon Inkjet Printer,Electronics,8500,RetailMart Delhi,Delhi,North,76500.0
+1071,S002,P011,9.0,2025-01-02,18252.0,Mi Power Bank,Accessories,1500,RetailMart Delhi,Delhi,North,13500.0
+1072,S002,P015,4.0,2025-01-22,28632.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,30000.0
+1073,S002,P008,8.0,2025-01-28,56560.0,Canon Inkjet Printer,Electronics,8500,RetailMart Delhi,Delhi,North,68000.0
+1074,S002,P015,1.0,2025-01-22,6709.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,7500.0
+1075,S002,P001,7.0,2025-02-03,55678.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Delhi,Delhi,North,385000.0
+1076,S002,P005,7.0,2025-03-31,67235.0,Lenovo Tablet,Electronics,22000,RetailMart Delhi,Delhi,North,154000.0
+1077,S002,P011,8.0,2025-01-20,28888.0,Mi Power Bank,Accessories,1500,RetailMart Delhi,Delhi,North,12000.0
+1078,S002,P005,4.0,2025-01-08,39956.0,Lenovo Tablet,Electronics,22000,RetailMart Delhi,Delhi,North,88000.0
+1079,S002,P012,9.0,2025-01-08,50742.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Delhi,Delhi,North,7200.0
+1080,S002,P001,1.0,2025-03-16,8311.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Delhi,Delhi,North,55000.0
+1081,S002,P009,9.0,2025-01-21,12879.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Delhi,Delhi,North,40500.0
+1082,S002,P009,2.0,2025-01-24,3244.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Delhi,Delhi,North,9000.0
+1083,S002,P010,2.0,2025-03-28,8706.0,Sony Digital Camera,Electronics,42000,RetailMart Delhi,Delhi,North,84000.0
+1084,S002,P007,2.0,2025-03-14,9066.0,HP Wireless Mouse,Accessories,1200,RetailMart Delhi,Delhi,North,2400.0
+1085,S002,P010,10.0,2025-01-06,18430.0,Sony Digital Camera,Electronics,42000,RetailMart Delhi,Delhi,North,420000.0
+1086,S002,P007,10.0,2025-03-14,90650.0,HP Wireless Mouse,Accessories,1200,RetailMart Delhi,Delhi,North,12000.0
+1087,S002,P006,5.0,2025-01-27,28235.0,Logitech Keyboard,Accessories,1800,RetailMart Delhi,Delhi,North,9000.0
+1088,S002,P004,5.0,2025-02-20,13220.0,Apple Smart Watch,Wearables,35000,RetailMart Delhi,Delhi,North,175000.0
+1089,S002,P011,5.0,2025-02-28,28400.0,Mi Power Bank,Accessories,1500,RetailMart Delhi,Delhi,North,7500.0
+1090,S002,P015,2.0,2025-01-02,16016.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,15000.0
+1091,S002,P010,10.0,2025-01-13,17000.0,Sony Digital Camera,Electronics,42000,RetailMart Delhi,Delhi,North,420000.0
+1092,S002,P009,4.0,2025-03-06,19380.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Delhi,Delhi,North,18000.0
+1093,S002,P003,6.0,2025-01-09,27012.0,Boat Wireless Headphones,Accessories,2500,RetailMart Delhi,Delhi,North,15000.0
+1094,S002,P006,5.0,2025-01-21,38395.0,Logitech Keyboard,Accessories,1800,RetailMart Delhi,Delhi,North,9000.0
+1095,S002,P014,9.0,2025-02-08,82494.0,Acer Gaming Monitor,Electronics,18000,RetailMart Delhi,Delhi,North,162000.0
+1096,S002,P001,9.0,2025-02-08,19773.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Delhi,Delhi,North,495000.0
+1097,S002,P015,3.0,2025-02-03,7173.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,22500.0
+1098,S002,P015,2.0,2025-03-12,6092.0,Epson Scanner,Electronics,7500,RetailMart Delhi,Delhi,North,15000.0
+1099,S002,P005,5.0,2025-03-19,19750.0,Lenovo Tablet,Electronics,22000,RetailMart Delhi,Delhi,North,110000.0
+1100,S002,P012,6.0,2025-01-27,28950.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Delhi,Delhi,North,4800.0
+1101,S003,P009,8.0,2025-02-02,10656.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Mumbai,Mumbai,West,36000.0
+1102,S003,P002,7.0,2025-02-05,8554.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Mumbai,Mumbai,West,196000.0
+1103,S003,P001,6.0,2025-01-17,28746.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Mumbai,Mumbai,West,330000.0
+1104,S003,P003,8.0,2025-03-12,60056.0,Boat Wireless Headphones,Accessories,2500,RetailMart Mumbai,Mumbai,West,20000.0
+1105,S003,P009,1.0,2025-01-15,1732.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Mumbai,Mumbai,West,4500.0
+1106,S003,P015,3.0,2025-03-11,3270.0,Epson Scanner,Electronics,7500,RetailMart Mumbai,Mumbai,West,22500.0
+1107,S003,P014,6.0,2025-03-16,57312.0,Acer Gaming Monitor,Electronics,18000,RetailMart Mumbai,Mumbai,West,108000.0
+1108,S003,P003,7.0,2025-01-17,8295.0,Boat Wireless Headphones,Accessories,2500,RetailMart Mumbai,Mumbai,West,17500.0
+1109,S003,P005,6.0,2025-01-06,38172.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,132000.0
+1110,S003,P004,4.0,2025-03-27,8736.0,Apple Smart Watch,Wearables,35000,RetailMart Mumbai,Mumbai,West,140000.0
+1111,S003,P006,9.0,2025-02-22,27288.0,Logitech Keyboard,Accessories,1800,RetailMart Mumbai,Mumbai,West,16200.0
+1112,S003,P015,4.0,2025-01-21,13600.0,Epson Scanner,Electronics,7500,RetailMart Mumbai,Mumbai,West,30000.0
+1113,S003,P015,7.0,2025-01-04,24066.0,Epson Scanner,Electronics,7500,RetailMart Mumbai,Mumbai,West,52500.0
+1114,S003,P012,6.0,2025-02-22,27390.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Mumbai,Mumbai,West,4800.0
+1115,S003,P005,3.0,2025-03-31,6813.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,66000.0
+1116,S003,P007,1.0,2025-03-02,4144.0,HP Wireless Mouse,Accessories,1200,RetailMart Mumbai,Mumbai,West,1200.0
+1117,S003,P004,8.0,2025-02-14,44000.0,Apple Smart Watch,Wearables,35000,RetailMart Mumbai,Mumbai,West,280000.0
+1118,S003,P014,4.0,2025-01-29,3548.0,Acer Gaming Monitor,Electronics,18000,RetailMart Mumbai,Mumbai,West,72000.0
+1119,S003,P011,4.0,2025-02-21,23512.0,Mi Power Bank,Accessories,1500,RetailMart Mumbai,Mumbai,West,6000.0
+1120,S003,P005,2.0,2025-02-05,12506.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,44000.0
+1121,S003,P011,9.0,2025-02-21,83565.0,Mi Power Bank,Accessories,1500,RetailMart Mumbai,Mumbai,West,13500.0
+1122,S003,P006,1.0,2025-01-15,4779.0,Logitech Keyboard,Accessories,1800,RetailMart Mumbai,Mumbai,West,1800.0
+1123,S003,P003,10.0,2025-02-03,11260.0,Boat Wireless Headphones,Accessories,2500,RetailMart Mumbai,Mumbai,West,25000.0
+1124,S003,P002,10.0,2025-02-25,61630.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Mumbai,Mumbai,West,280000.0
+1125,S003,P012,6.0,2025-02-25,53274.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Mumbai,Mumbai,West,4800.0
+1126,S003,P002,7.0,2025-03-15,25298.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Mumbai,Mumbai,West,196000.0
+1127,S003,P005,1.0,2025-02-25,527.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,22000.0
+1128,S003,P009,9.0,2025-03-29,33552.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Mumbai,Mumbai,West,40500.0
+1129,S003,P006,7.0,2025-01-09,41363.0,Logitech Keyboard,Accessories,1800,RetailMart Mumbai,Mumbai,West,12600.0
+1130,S003,P010,6.0,2025-03-26,15246.0,Sony Digital Camera,Electronics,42000,RetailMart Mumbai,Mumbai,West,252000.0
+1131,S003,P012,5.0,2025-03-06,27835.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Mumbai,Mumbai,West,4000.0
+1132,S003,P011,7.0,2025-02-11,49644.0,Mi Power Bank,Accessories,1500,RetailMart Mumbai,Mumbai,West,10500.0
+1133,S003,P012,5.0,2025-03-12,12925.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Mumbai,Mumbai,West,4000.0
+1134,S003,P004,7.0,2025-03-27,46977.0,Apple Smart Watch,Wearables,35000,RetailMart Mumbai,Mumbai,West,245000.0
+1135,S003,P011,3.0,2025-03-20,29472.0,Mi Power Bank,Accessories,1500,RetailMart Mumbai,Mumbai,West,4500.0
+1136,S003,P005,7.0,2025-03-12,3542.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,154000.0
+1137,S003,P005,5.0,2025-01-27,37715.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,110000.0
+1138,S003,P013,10.0,2025-03-19,57790.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Mumbai,Mumbai,West,45000.0
+1139,S003,P008,8.0,2025-02-26,32008.0,Canon Inkjet Printer,Electronics,8500,RetailMart Mumbai,Mumbai,West,68000.0
+1140,S003,P009,8.0,2025-01-22,15112.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Mumbai,Mumbai,West,36000.0
+1141,S003,P005,9.0,2025-03-26,53919.0,Lenovo Tablet,Electronics,22000,RetailMart Mumbai,Mumbai,West,198000.0
+1142,S003,P002,4.0,2025-03-28,22340.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Mumbai,Mumbai,West,112000.0
+1143,S003,P004,4.0,2025-01-19,3600.0,Apple Smart Watch,Wearables,35000,RetailMart Mumbai,Mumbai,West,140000.0
+1144,S003,P001,4.0,2025-03-02,6772.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Mumbai,Mumbai,West,220000.0
+1145,S003,P008,7.0,2025-03-22,69517.0,Canon Inkjet Printer,Electronics,8500,RetailMart Mumbai,Mumbai,West,59500.0
+1147,S003,P004,3.0,2025-03-25,1770.0,Apple Smart Watch,Wearables,35000,RetailMart Mumbai,Mumbai,West,105000.0
+1148,S003,P015,2.0,2025-02-24,8170.0,Epson Scanner,Electronics,7500,RetailMart Mumbai,Mumbai,West,15000.0
+1149,S003,P003,9.0,2025-03-01,11898.0,Boat Wireless Headphones,Accessories,2500,RetailMart Mumbai,Mumbai,West,22500.0
+1150,S003,P009,4.0,2025-01-16,31912.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Mumbai,Mumbai,West,18000.0
+1151,S004,P003,8.0,2025-03-27,73616.0,Boat Wireless Headphones,Accessories,2500,RetailMart Pune,Pune,West,20000.0
+1152,S004,P009,10.0,2025-02-10,77510.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Pune,Pune,West,45000.0
+1153,S004,P010,9.0,2025-02-24,85284.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,378000.0
+1154,S004,P008,3.0,2025-03-02,23619.0,Canon Inkjet Printer,Electronics,8500,RetailMart Pune,Pune,West,25500.0
+1155,S004,P005,4.0,2025-03-23,20172.0,Lenovo Tablet,Electronics,22000,RetailMart Pune,Pune,West,88000.0
+1156,S004,P013,9.0,2025-03-04,39771.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,40500.0
+1157,S004,P005,8.0,2025-01-10,41448.0,Lenovo Tablet,Electronics,22000,RetailMart Pune,Pune,West,176000.0
+1158,S004,P004,5.0,2025-02-12,28690.0,Apple Smart Watch,Wearables,35000,RetailMart Pune,Pune,West,175000.0
+1159,S004,P015,9.0,2025-01-11,24903.0,Epson Scanner,Electronics,7500,RetailMart Pune,Pune,West,67500.0
+1160,S004,P003,4.0,2025-02-19,12012.0,Boat Wireless Headphones,Accessories,2500,RetailMart Pune,Pune,West,10000.0
+1161,S004,P012,4.0,2025-01-09,29188.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Pune,Pune,West,3200.0
+1162,S004,P007,6.0,2025-03-11,48798.0,HP Wireless Mouse,Accessories,1200,RetailMart Pune,Pune,West,7200.0
+1163,S004,P007,1.0,2025-01-27,7383.0,HP Wireless Mouse,Accessories,1200,RetailMart Pune,Pune,West,1200.0
+1164,S004,P007,10.0,2025-03-31,8200.0,HP Wireless Mouse,Accessories,1200,RetailMart Pune,Pune,West,12000.0
+1165,S004,P014,10.0,2025-02-18,83140.0,Acer Gaming Monitor,Electronics,18000,RetailMart Pune,Pune,West,180000.0
+1166,S004,P001,6.0,2025-02-08,41334.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Pune,Pune,West,330000.0
+1167,S004,P014,7.0,2025-03-10,66129.0,Acer Gaming Monitor,Electronics,18000,RetailMart Pune,Pune,West,126000.0
+1168,S004,P013,10.0,2025-01-29,84990.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,45000.0
+1169,S004,P004,5.0,2025-02-25,42280.0,Apple Smart Watch,Wearables,35000,RetailMart Pune,Pune,West,175000.0
+1170,S004,P001,7.0,2025-02-13,49868.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Pune,Pune,West,385000.0
+1171,S004,P012,3.0,2025-03-01,7773.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Pune,Pune,West,2400.0
+1172,S004,P010,9.0,2025-01-04,62595.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,378000.0
+1173,S004,P010,10.0,2025-03-26,9440.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,420000.0
+1174,S004,P002,7.0,2025-01-18,56448.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Pune,Pune,West,196000.0
+1175,S004,P003,1.0,2025-02-03,6711.0,Boat Wireless Headphones,Accessories,2500,RetailMart Pune,Pune,West,2500.0
+1176,S004,P006,4.0,2025-02-28,23420.0,Logitech Keyboard,Accessories,1800,RetailMart Pune,Pune,West,7200.0
+1177,S004,P006,7.0,2025-02-05,51842.0,Logitech Keyboard,Accessories,1800,RetailMart Pune,Pune,West,12600.0
+1178,S004,P005,0.0,2025-03-02,1634.0,Lenovo Tablet,Electronics,22000,RetailMart Pune,Pune,West,0.0
+1179,S004,P012,9.0,2025-01-07,56097.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Pune,Pune,West,7200.0
+1181,S004,P013,0.0,2025-02-01,3766.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,0.0
+1182,S004,P014,1.0,2025-03-21,2996.0,Acer Gaming Monitor,Electronics,18000,RetailMart Pune,Pune,West,18000.0
+1183,S004,P004,3.0,2025-03-02,7122.0,Apple Smart Watch,Wearables,35000,RetailMart Pune,Pune,West,105000.0
+1184,S004,P010,4.0,2025-03-01,18792.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,168000.0
+1185,S004,P013,6.0,2025-01-22,14256.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,27000.0
+1186,S004,P013,3.0,2025-02-09,6813.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,13500.0
+1187,S004,P010,1.0,2025-02-09,9933.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,42000.0
+1188,S004,P011,7.0,2025-02-20,26243.0,Mi Power Bank,Accessories,1500,RetailMart Pune,Pune,West,10500.0
+1189,S004,P002,10.0,2025-03-30,44780.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Pune,Pune,West,280000.0
+1190,S004,P002,5.0,2025-03-29,12415.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Pune,Pune,West,140000.0
+1191,S004,P013,10.0,2025-01-06,61880.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Pune,Pune,West,45000.0
+1192,S004,P009,7.0,2025-03-26,45997.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Pune,Pune,West,31500.0
+1194,S004,P001,7.0,2025-03-04,15603.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Pune,Pune,West,385000.0
+1195,S004,P007,6.0,2025-03-23,48192.0,HP Wireless Mouse,Accessories,1200,RetailMart Pune,Pune,West,7200.0
+1196,S004,P012,3.0,2025-02-25,10155.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Pune,Pune,West,2400.0
+1197,S004,P012,9.0,2025-03-25,44325.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Pune,Pune,West,7200.0
+1198,S004,P010,9.0,2025-03-03,73044.0,Sony Digital Camera,Electronics,42000,RetailMart Pune,Pune,West,378000.0
+1199,S004,P007,10.0,2025-02-04,57800.0,HP Wireless Mouse,Accessories,1200,RetailMart Pune,Pune,West,12000.0
+1200,S004,P014,4.0,2025-01-12,20276.0,Acer Gaming Monitor,Electronics,18000,RetailMart Pune,Pune,West,72000.0
+1201,S005,P015,8.0,2025-02-01,64904.0,Epson Scanner,Electronics,7500,RetailMart Ahmedabad,Ahmedabad,West,60000.0
+1202,S005,P010,10.0,2025-03-27,67090.0,Sony Digital Camera,Electronics,42000,RetailMart Ahmedabad,Ahmedabad,West,420000.0
+1203,S005,P006,1.0,2025-03-05,5825.0,Logitech Keyboard,Accessories,1800,RetailMart Ahmedabad,Ahmedabad,West,1800.0
+1204,S005,P003,8.0,2025-01-28,50504.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ahmedabad,Ahmedabad,West,20000.0
+1205,S005,P013,5.0,2025-02-13,25405.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Ahmedabad,Ahmedabad,West,22500.0
+1206,S005,P015,10.0,2025-03-31,50260.0,Epson Scanner,Electronics,7500,RetailMart Ahmedabad,Ahmedabad,West,75000.0
+1207,S005,P009,1.0,2025-03-08,3630.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ahmedabad,Ahmedabad,West,4500.0
+1208,S005,P002,4.0,2025-02-22,34016.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,112000.0
+1209,S005,P009,4.0,2025-03-30,33200.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ahmedabad,Ahmedabad,West,18000.0
+1210,S005,P011,8.0,2025-02-27,6256.0,Mi Power Bank,Accessories,1500,RetailMart Ahmedabad,Ahmedabad,West,12000.0
+1211,S005,P002,5.0,2025-01-29,35625.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,140000.0
+1212,S005,P012,4.0,2025-02-09,26184.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,3200.0
+1213,S005,P008,9.0,2025-03-09,55188.0,Canon Inkjet Printer,Electronics,8500,RetailMart Ahmedabad,Ahmedabad,West,76500.0
+1214,S005,P007,9.0,2025-02-12,56376.0,HP Wireless Mouse,Accessories,1200,RetailMart Ahmedabad,Ahmedabad,West,10800.0
+1215,S005,P012,8.0,2025-02-04,44184.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,6400.0
+1216,S005,P005,4.0,2025-01-16,14620.0,Lenovo Tablet,Electronics,22000,RetailMart Ahmedabad,Ahmedabad,West,88000.0
+1217,S005,P006,2.0,2025-03-10,7066.0,Logitech Keyboard,Accessories,1800,RetailMart Ahmedabad,Ahmedabad,West,3600.0
+1218,S005,P004,4.0,2025-03-03,20120.0,Apple Smart Watch,Wearables,35000,RetailMart Ahmedabad,Ahmedabad,West,140000.0
+1219,S005,P012,10.0,2025-03-09,51360.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,8000.0
+1220,S005,P002,4.0,2025-02-07,16908.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,112000.0
+1221,S005,P006,3.0,2025-02-08,2193.0,Logitech Keyboard,Accessories,1800,RetailMart Ahmedabad,Ahmedabad,West,5400.0
+1222,S005,P012,9.0,2025-01-17,44946.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,7200.0
+1223,S005,P001,1.0,2025-03-12,5286.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Ahmedabad,Ahmedabad,West,55000.0
+1224,S005,P012,3.0,2025-03-23,25626.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,2400.0
+1225,S005,P002,0.0,2025-03-15,5158.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,0.0
+1226,S005,P008,8.0,2025-02-26,48656.0,Canon Inkjet Printer,Electronics,8500,RetailMart Ahmedabad,Ahmedabad,West,68000.0
+1227,S005,P003,1.0,2025-02-02,8327.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ahmedabad,Ahmedabad,West,2500.0
+1228,S005,P002,2.0,2025-02-21,17112.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,56000.0
+1229,S005,P002,10.0,2025-03-22,13780.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,280000.0
+1230,S005,P003,3.0,2025-03-14,16434.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ahmedabad,Ahmedabad,West,7500.0
+1231,S005,P002,4.0,2025-01-16,38572.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,112000.0
+1232,S005,P013,7.0,2025-03-19,29379.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Ahmedabad,Ahmedabad,West,31500.0
+1233,S005,P013,9.0,2025-02-18,70929.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Ahmedabad,Ahmedabad,West,40500.0
+1234,S005,P015,8.0,2025-02-08,60200.0,Epson Scanner,Electronics,7500,RetailMart Ahmedabad,Ahmedabad,West,60000.0
+1235,S005,P005,10.0,2025-03-21,14860.0,Lenovo Tablet,Electronics,22000,RetailMart Ahmedabad,Ahmedabad,West,220000.0
+1236,S005,P010,2.0,2025-01-27,7914.0,Sony Digital Camera,Electronics,42000,RetailMart Ahmedabad,Ahmedabad,West,84000.0
+1237,S005,P005,2.0,2025-01-21,8858.0,Lenovo Tablet,Electronics,22000,RetailMart Ahmedabad,Ahmedabad,West,44000.0
+1238,S005,P003,9.0,2025-01-10,27576.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ahmedabad,Ahmedabad,West,22500.0
+1239,S005,P001,7.0,2025-02-27,57393.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Ahmedabad,Ahmedabad,West,385000.0
+1240,S005,P005,1.0,2025-01-30,5220.0,Lenovo Tablet,Electronics,22000,RetailMart Ahmedabad,Ahmedabad,West,22000.0
+1241,S005,P012,5.0,2025-03-31,39690.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,4000.0
+1242,S005,P002,4.0,2025-02-03,14964.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,112000.0
+1243,S005,P007,0.0,2025-03-11,8366.0,HP Wireless Mouse,Accessories,1200,RetailMart Ahmedabad,Ahmedabad,West,0.0
+1244,S005,P011,3.0,2025-02-04,8490.0,Mi Power Bank,Accessories,1500,RetailMart Ahmedabad,Ahmedabad,West,4500.0
+1245,S005,P002,1.0,2025-01-22,5539.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,28000.0
+1246,S005,P010,10.0,2025-02-06,76950.0,Sony Digital Camera,Electronics,42000,RetailMart Ahmedabad,Ahmedabad,West,420000.0
+1247,S005,P002,8.0,2025-03-30,43856.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ahmedabad,Ahmedabad,West,224000.0
+1248,S005,P012,7.0,2025-02-04,60893.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ahmedabad,Ahmedabad,West,5600.0
+1249,S005,P009,8.0,2025-02-26,14536.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ahmedabad,Ahmedabad,West,36000.0
+1250,S005,P010,1.0,2025-02-25,5780.0,Sony Digital Camera,Electronics,42000,RetailMart Ahmedabad,Ahmedabad,West,42000.0
+1251,S006,P010,5.0,2025-01-04,9980.0,Sony Digital Camera,Electronics,42000,RetailMart Bengaluru,Bengaluru,South,210000.0
+1252,S006,P004,10.0,2025-03-17,8390.0,Apple Smart Watch,Wearables,35000,RetailMart Bengaluru,Bengaluru,South,350000.0
+1253,S006,P013,5.0,2025-03-15,5795.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,22500.0
+1254,S006,P013,3.0,2025-03-02,27006.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,13500.0
+1255,S006,P011,8.0,2025-02-05,27784.0,Mi Power Bank,Accessories,1500,RetailMart Bengaluru,Bengaluru,South,12000.0
+1256,S006,P010,7.0,2025-03-23,59892.0,Sony Digital Camera,Electronics,42000,RetailMart Bengaluru,Bengaluru,South,294000.0
+1257,S006,P002,8.0,2025-02-14,57520.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bengaluru,Bengaluru,South,224000.0
+1258,S006,P006,6.0,2025-03-27,13278.0,Logitech Keyboard,Accessories,1800,RetailMart Bengaluru,Bengaluru,South,10800.0
+1259,S006,P014,3.0,2025-02-12,21732.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,54000.0
+1260,S006,P012,8.0,2025-02-06,56488.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bengaluru,Bengaluru,South,6400.0
+1261,S006,P014,9.0,2025-01-05,71559.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,162000.0
+1262,S006,P002,6.0,2025-02-02,34776.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bengaluru,Bengaluru,South,168000.0
+1263,S006,P002,7.0,2025-03-07,3626.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bengaluru,Bengaluru,South,196000.0
+1264,S006,P011,9.0,2025-03-01,65430.0,Mi Power Bank,Accessories,1500,RetailMart Bengaluru,Bengaluru,South,13500.0
+1265,S006,P001,4.0,2025-03-08,25708.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bengaluru,Bengaluru,South,220000.0
+1266,S006,P010,8.0,2025-03-22,61936.0,Sony Digital Camera,Electronics,42000,RetailMart Bengaluru,Bengaluru,South,336000.0
+1267,S006,P013,1.0,2025-01-27,4875.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,4500.0
+1268,S006,P009,3.0,2025-02-06,23034.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bengaluru,Bengaluru,South,13500.0
+1269,S006,P015,8.0,2025-01-16,7776.0,Epson Scanner,Electronics,7500,RetailMart Bengaluru,Bengaluru,South,60000.0
+1270,S006,P011,10.0,2025-01-31,30940.0,Mi Power Bank,Accessories,1500,RetailMart Bengaluru,Bengaluru,South,15000.0
+1271,S006,P005,9.0,2025-01-02,85932.0,Lenovo Tablet,Electronics,22000,RetailMart Bengaluru,Bengaluru,South,198000.0
+1272,S006,P007,2.0,2025-01-29,4716.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,2400.0
+1273,S006,P008,0.0,2025-03-24,6044.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bengaluru,Bengaluru,South,0.0
+1274,S006,P008,5.0,2025-03-07,24895.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bengaluru,Bengaluru,South,42500.0
+1275,S006,P007,8.0,2025-03-02,35944.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,9600.0
+1276,S006,P008,9.0,2025-01-19,61056.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bengaluru,Bengaluru,South,76500.0
+1277,S006,P004,10.0,2025-03-07,27360.0,Apple Smart Watch,Wearables,35000,RetailMart Bengaluru,Bengaluru,South,350000.0
+1278,S006,P014,2.0,2025-02-05,14596.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,36000.0
+1279,S006,P006,9.0,2025-02-04,4878.0,Logitech Keyboard,Accessories,1800,RetailMart Bengaluru,Bengaluru,South,16200.0
+1280,S006,P005,5.0,2025-03-17,42610.0,Lenovo Tablet,Electronics,22000,RetailMart Bengaluru,Bengaluru,South,110000.0
+1281,S006,P014,3.0,2025-02-27,27972.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,54000.0
+1282,S006,P008,6.0,2025-02-12,57252.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bengaluru,Bengaluru,South,51000.0
+1283,S006,P013,9.0,2025-02-18,71640.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,40500.0
+1284,S006,P015,6.0,2025-01-25,26472.0,Epson Scanner,Electronics,7500,RetailMart Bengaluru,Bengaluru,South,45000.0
+1285,S006,P010,7.0,2025-01-30,50610.0,Sony Digital Camera,Electronics,42000,RetailMart Bengaluru,Bengaluru,South,294000.0
+1286,S006,P001,6.0,2025-03-02,40476.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bengaluru,Bengaluru,South,330000.0
+1287,S006,P007,3.0,2025-03-05,3318.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,3600.0
+1288,S006,P003,9.0,2025-03-17,53451.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bengaluru,Bengaluru,South,22500.0
+1289,S006,P014,2.0,2025-02-26,4266.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,36000.0
+1290,S006,P009,8.0,2025-01-02,22888.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bengaluru,Bengaluru,South,36000.0
+1291,S006,P007,3.0,2025-01-10,24576.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,3600.0
+1292,S006,P013,5.0,2025-02-13,35060.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,22500.0
+1293,S006,P011,2.0,2025-02-12,18484.0,Mi Power Bank,Accessories,1500,RetailMart Bengaluru,Bengaluru,South,3000.0
+1294,S006,P007,6.0,2025-03-22,50964.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,7200.0
+1295,S006,P014,9.0,2025-01-05,14589.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bengaluru,Bengaluru,South,162000.0
+1296,S006,P004,5.0,2025-01-30,9900.0,Apple Smart Watch,Wearables,35000,RetailMart Bengaluru,Bengaluru,South,175000.0
+1297,S006,P007,2.0,2025-03-23,4292.0,HP Wireless Mouse,Accessories,1200,RetailMart Bengaluru,Bengaluru,South,2400.0
+1298,S006,P008,3.0,2025-03-30,16218.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bengaluru,Bengaluru,South,25500.0
+1299,S006,P015,1.0,2025-01-06,5814.0,Epson Scanner,Electronics,7500,RetailMart Bengaluru,Bengaluru,South,7500.0
+1300,S006,P013,1.0,2025-02-07,6373.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bengaluru,Bengaluru,South,4500.0
+1301,S007,P006,7.0,2025-01-19,31500.0,Logitech Keyboard,Accessories,1800,RetailMart Chennai,Chennai,South,12600.0
+1302,S007,P009,7.0,2025-03-14,24150.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Chennai,Chennai,South,31500.0
+1303,S007,P003,3.0,2025-01-11,20301.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chennai,Chennai,South,7500.0
+1304,S007,P010,4.0,2025-03-05,11376.0,Sony Digital Camera,Electronics,42000,RetailMart Chennai,Chennai,South,168000.0
+1305,S007,P004,8.0,2025-03-23,37288.0,Apple Smart Watch,Wearables,35000,RetailMart Chennai,Chennai,South,280000.0
+1306,S007,P008,5.0,2025-03-27,3265.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chennai,Chennai,South,42500.0
+1307,S007,P015,8.0,2025-02-06,75640.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,60000.0
+1308,S007,P003,2.0,2025-02-26,12322.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chennai,Chennai,South,5000.0
+1309,S007,P010,5.0,2025-03-23,37255.0,Sony Digital Camera,Electronics,42000,RetailMart Chennai,Chennai,South,210000.0
+1310,S007,P012,5.0,2025-02-28,27245.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Chennai,Chennai,South,4000.0
+1311,S007,P004,7.0,2025-03-03,15729.0,Apple Smart Watch,Wearables,35000,RetailMart Chennai,Chennai,South,245000.0
+1312,S007,P004,7.0,2025-03-15,44667.0,Apple Smart Watch,Wearables,35000,RetailMart Chennai,Chennai,South,245000.0
+1313,S007,P010,5.0,2025-03-31,26685.0,Sony Digital Camera,Electronics,42000,RetailMart Chennai,Chennai,South,210000.0
+1314,S007,P001,7.0,2025-02-05,4424.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chennai,Chennai,South,385000.0
+1315,S007,P010,1.0,2025-03-19,8638.0,Sony Digital Camera,Electronics,42000,RetailMart Chennai,Chennai,South,42000.0
+1316,S007,P014,5.0,2025-01-30,31360.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chennai,Chennai,South,90000.0
+1318,S007,P011,3.0,2025-03-22,6273.0,Mi Power Bank,Accessories,1500,RetailMart Chennai,Chennai,South,4500.0
+1319,S007,P015,1.0,2025-02-09,7722.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,7500.0
+1320,S007,P001,10.0,2025-02-16,26530.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chennai,Chennai,South,550000.0
+1321,S007,P002,5.0,2025-02-11,36535.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chennai,Chennai,South,140000.0
+1322,S007,P003,4.0,2025-01-17,37348.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chennai,Chennai,South,10000.0
+1323,S007,P015,6.0,2025-03-09,52326.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,45000.0
+1324,S007,P015,5.0,2025-01-22,23550.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,37500.0
+1325,S007,P015,8.0,2025-02-07,48392.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,60000.0
+1326,S007,P013,0.0,2025-03-01,3466.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chennai,Chennai,South,0.0
+1327,S007,P003,4.0,2025-03-28,28044.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chennai,Chennai,South,10000.0
+1328,S007,P014,9.0,2025-02-16,17811.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chennai,Chennai,South,162000.0
+1329,S007,P013,7.0,2025-01-02,33824.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chennai,Chennai,South,31500.0
+1330,S007,P009,2.0,2025-02-28,13076.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Chennai,Chennai,South,9000.0
+1331,S007,P011,5.0,2025-03-16,33710.0,Mi Power Bank,Accessories,1500,RetailMart Chennai,Chennai,South,7500.0
+1332,S007,P014,6.0,2025-01-14,25980.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chennai,Chennai,South,108000.0
+1333,S007,P008,1.0,2025-03-21,9698.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chennai,Chennai,South,8500.0
+1334,S007,P006,10.0,2025-01-29,15350.0,Logitech Keyboard,Accessories,1800,RetailMart Chennai,Chennai,South,18000.0
+1335,S007,P011,8.0,2025-03-31,43608.0,Mi Power Bank,Accessories,1500,RetailMart Chennai,Chennai,South,12000.0
+1336,S007,P011,7.0,2025-01-15,19530.0,Mi Power Bank,Accessories,1500,RetailMart Chennai,Chennai,South,10500.0
+1337,S007,P001,1.0,2025-02-08,8571.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chennai,Chennai,South,55000.0
+1338,S007,P002,2.0,2025-01-31,18614.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chennai,Chennai,South,56000.0
+1339,S007,P003,7.0,2025-02-28,46046.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chennai,Chennai,South,17500.0
+1340,S007,P011,9.0,2025-02-23,27279.0,Mi Power Bank,Accessories,1500,RetailMart Chennai,Chennai,South,13500.0
+1341,S007,P015,7.0,2025-03-25,14854.0,Epson Scanner,Electronics,7500,RetailMart Chennai,Chennai,South,52500.0
+1342,S007,P014,8.0,2025-03-20,57488.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chennai,Chennai,South,144000.0
+1343,S007,P005,1.0,2025-03-30,6570.0,Lenovo Tablet,Electronics,22000,RetailMart Chennai,Chennai,South,22000.0
+1344,S007,P004,8.0,2025-02-26,34944.0,Apple Smart Watch,Wearables,35000,RetailMart Chennai,Chennai,South,280000.0
+1345,S007,P014,6.0,2025-01-13,39108.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chennai,Chennai,South,108000.0
+1346,S007,P009,6.0,2025-01-08,42138.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Chennai,Chennai,South,27000.0
+1347,S007,P005,4.0,2025-01-16,31800.0,Lenovo Tablet,Electronics,22000,RetailMart Chennai,Chennai,South,88000.0
+1348,S007,P002,4.0,2025-03-24,3396.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chennai,Chennai,South,112000.0
+1349,S007,P001,6.0,2025-02-01,15378.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chennai,Chennai,South,330000.0
+1350,S007,P013,10.0,2025-01-27,16240.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chennai,Chennai,South,45000.0
+1351,S008,P014,9.0,2025-01-27,36342.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,162000.0
+1352,S008,P014,4.0,2025-02-12,11668.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,72000.0
+1353,S008,P013,10.0,2025-01-01,50420.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Hyderabad,Hyderabad,South,45000.0
+1354,S008,P014,3.0,2025-01-17,28050.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,54000.0
+1355,S008,P005,3.0,2025-01-15,2766.0,Lenovo Tablet,Electronics,22000,RetailMart Hyderabad,Hyderabad,South,66000.0
+1356,S008,P003,1.0,2025-02-15,4398.0,Boat Wireless Headphones,Accessories,2500,RetailMart Hyderabad,Hyderabad,South,2500.0
+1357,S008,P010,6.0,2025-01-03,20124.0,Sony Digital Camera,Electronics,42000,RetailMart Hyderabad,Hyderabad,South,252000.0
+1358,S008,P005,1.0,2025-01-17,7397.0,Lenovo Tablet,Electronics,22000,RetailMart Hyderabad,Hyderabad,South,22000.0
+1359,S008,P009,2.0,2025-01-09,16604.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Hyderabad,Hyderabad,South,9000.0
+1360,S008,P008,6.0,2025-03-07,13716.0,Canon Inkjet Printer,Electronics,8500,RetailMart Hyderabad,Hyderabad,South,51000.0
+1362,S008,P012,9.0,2025-02-08,72036.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Hyderabad,Hyderabad,South,7200.0
+1363,S008,P011,1.0,2025-01-08,8347.0,Mi Power Bank,Accessories,1500,RetailMart Hyderabad,Hyderabad,South,1500.0
+1364,S008,P014,0.0,2025-02-24,15876.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,0.0
+1365,S008,P008,8.0,2025-01-10,14584.0,Canon Inkjet Printer,Electronics,8500,RetailMart Hyderabad,Hyderabad,South,68000.0
+1366,S008,P006,10.0,2025-01-19,15760.0,Logitech Keyboard,Accessories,1800,RetailMart Hyderabad,Hyderabad,South,18000.0
+1367,S008,P003,5.0,2025-03-21,47420.0,Boat Wireless Headphones,Accessories,2500,RetailMart Hyderabad,Hyderabad,South,12500.0
+1368,S008,P012,0.0,2025-02-18,55152.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Hyderabad,Hyderabad,South,0.0
+1369,S008,P005,8.0,2025-03-06,60384.0,Lenovo Tablet,Electronics,22000,RetailMart Hyderabad,Hyderabad,South,176000.0
+1370,S008,P002,2.0,2025-03-25,19066.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Hyderabad,Hyderabad,South,56000.0
+1371,S008,P012,4.0,2025-02-25,31592.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Hyderabad,Hyderabad,South,3200.0
+1372,S008,P015,4.0,2025-02-22,24212.0,Epson Scanner,Electronics,7500,RetailMart Hyderabad,Hyderabad,South,30000.0
+1373,S008,P014,8.0,2025-02-21,58520.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,144000.0
+1374,S008,P012,2.0,2025-02-10,14984.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Hyderabad,Hyderabad,South,1600.0
+1375,S008,P006,5.0,2025-02-17,15000.0,Logitech Keyboard,Accessories,1800,RetailMart Hyderabad,Hyderabad,South,9000.0
+1376,S008,P011,8.0,2025-01-09,15952.0,Mi Power Bank,Accessories,1500,RetailMart Hyderabad,Hyderabad,South,12000.0
+1377,S008,P014,2.0,2025-01-12,15150.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,36000.0
+1378,S008,P002,6.0,2025-01-17,57690.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Hyderabad,Hyderabad,South,168000.0
+1379,S008,P001,10.0,2025-03-13,97020.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Hyderabad,Hyderabad,South,550000.0
+1380,S008,P006,2.0,2025-02-22,12586.0,Logitech Keyboard,Accessories,1800,RetailMart Hyderabad,Hyderabad,South,3600.0
+1381,S008,P014,7.0,2025-01-07,36484.0,Acer Gaming Monitor,Electronics,18000,RetailMart Hyderabad,Hyderabad,South,126000.0
+1382,S008,P010,5.0,2025-02-15,10985.0,Sony Digital Camera,Electronics,42000,RetailMart Hyderabad,Hyderabad,South,210000.0
+1383,S008,P010,9.0,2025-01-28,27315.0,Sony Digital Camera,Electronics,42000,RetailMart Hyderabad,Hyderabad,South,378000.0
+1384,S008,P011,8.0,2025-01-29,18184.0,Mi Power Bank,Accessories,1500,RetailMart Hyderabad,Hyderabad,South,12000.0
+1385,S008,P006,9.0,2025-02-17,21438.0,Logitech Keyboard,Accessories,1800,RetailMart Hyderabad,Hyderabad,South,16200.0
+1386,S008,P013,5.0,2025-03-15,21025.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Hyderabad,Hyderabad,South,22500.0
+1387,S008,P013,7.0,2025-03-13,67347.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Hyderabad,Hyderabad,South,31500.0
+1388,S008,P001,10.0,2025-03-26,48810.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Hyderabad,Hyderabad,South,550000.0
+1389,S008,P001,3.0,2025-02-04,16686.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Hyderabad,Hyderabad,South,165000.0
+1390,S008,P015,6.0,2025-02-14,3600.0,Epson Scanner,Electronics,7500,RetailMart Hyderabad,Hyderabad,South,45000.0
+1391,S008,P003,3.0,2025-03-14,21198.0,Boat Wireless Headphones,Accessories,2500,RetailMart Hyderabad,Hyderabad,South,7500.0
+1392,S008,P002,3.0,2025-03-23,3006.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Hyderabad,Hyderabad,South,84000.0
+1393,S008,P002,9.0,2025-01-28,59967.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Hyderabad,Hyderabad,South,252000.0
+1394,S008,P007,8.0,2025-02-13,24624.0,HP Wireless Mouse,Accessories,1200,RetailMart Hyderabad,Hyderabad,South,9600.0
+1395,S008,P006,5.0,2025-02-11,48995.0,Logitech Keyboard,Accessories,1800,RetailMart Hyderabad,Hyderabad,South,9000.0
+1396,S008,P010,2.0,2025-01-07,6098.0,Sony Digital Camera,Electronics,42000,RetailMart Hyderabad,Hyderabad,South,84000.0
+1397,S008,P003,10.0,2025-01-07,18360.0,Boat Wireless Headphones,Accessories,2500,RetailMart Hyderabad,Hyderabad,South,25000.0
+1398,S008,P005,0.0,2025-03-26,59576.0,Lenovo Tablet,Electronics,22000,RetailMart Hyderabad,Hyderabad,South,0.0
+1399,S008,P008,10.0,2025-02-26,72850.0,Canon Inkjet Printer,Electronics,8500,RetailMart Hyderabad,Hyderabad,South,85000.0
+1400,S008,P005,4.0,2025-03-07,9456.0,Lenovo Tablet,Electronics,22000,RetailMart Hyderabad,Hyderabad,South,88000.0
+1401,S009,P006,7.0,2025-01-15,35980.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,12600.0
+1402,S009,P011,10.0,2025-03-04,91330.0,Mi Power Bank,Accessories,1500,RetailMart Kochi,Kochi,South,15000.0
+1403,S009,P011,5.0,2025-01-06,20560.0,Mi Power Bank,Accessories,1500,RetailMart Kochi,Kochi,South,7500.0
+1404,S009,P007,10.0,2025-01-08,6250.0,HP Wireless Mouse,Accessories,1200,RetailMart Kochi,Kochi,South,12000.0
+1405,S009,P004,5.0,2025-01-28,13740.0,Apple Smart Watch,Wearables,35000,RetailMart Kochi,Kochi,South,175000.0
+1406,S009,P013,5.0,2025-02-07,29375.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,22500.0
+1407,S009,P002,1.0,2025-03-05,7555.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kochi,Kochi,South,28000.0
+1408,S009,P003,3.0,2025-02-18,27675.0,Boat Wireless Headphones,Accessories,2500,RetailMart Kochi,Kochi,South,7500.0
+1409,S009,P012,4.0,2025-03-06,38616.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kochi,Kochi,South,3200.0
+1410,S009,P014,6.0,2025-01-10,42030.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kochi,Kochi,South,108000.0
+1411,S009,P014,1.0,2025-02-25,807.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kochi,Kochi,South,18000.0
+1412,S009,P008,2.0,2025-02-10,19866.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kochi,Kochi,South,17000.0
+1413,S009,P007,10.0,2025-02-21,73430.0,HP Wireless Mouse,Accessories,1200,RetailMart Kochi,Kochi,South,12000.0
+1414,S009,P005,2.0,2025-02-21,1682.0,Lenovo Tablet,Electronics,22000,RetailMart Kochi,Kochi,South,44000.0
+1415,S009,P006,3.0,2025-03-21,24114.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,5400.0
+1416,S009,P014,6.0,2025-01-12,45930.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kochi,Kochi,South,108000.0
+1417,S009,P014,2.0,2025-02-01,15276.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kochi,Kochi,South,36000.0
+1418,S009,P010,7.0,2025-03-09,12516.0,Sony Digital Camera,Electronics,42000,RetailMart Kochi,Kochi,South,294000.0
+1419,S009,P007,5.0,2025-02-13,20650.0,HP Wireless Mouse,Accessories,1200,RetailMart Kochi,Kochi,South,6000.0
+1420,S009,P006,3.0,2025-01-10,26589.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,5400.0
+1421,S009,P011,2.0,2025-03-09,17710.0,Mi Power Bank,Accessories,1500,RetailMart Kochi,Kochi,South,3000.0
+1422,S009,P004,6.0,2025-02-14,17514.0,Apple Smart Watch,Wearables,35000,RetailMart Kochi,Kochi,South,210000.0
+1423,S009,P004,2.0,2025-01-19,9386.0,Apple Smart Watch,Wearables,35000,RetailMart Kochi,Kochi,South,70000.0
+1424,S009,P004,3.0,2025-03-19,9012.0,Apple Smart Watch,Wearables,35000,RetailMart Kochi,Kochi,South,105000.0
+1425,S009,P013,2.0,2025-01-23,17190.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,9000.0
+1426,S009,P008,10.0,2025-03-16,78540.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kochi,Kochi,South,85000.0
+1427,S009,P011,10.0,2025-03-24,57950.0,Mi Power Bank,Accessories,1500,RetailMart Kochi,Kochi,South,15000.0
+1428,S009,P014,6.0,2025-01-20,46230.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kochi,Kochi,South,108000.0
+1429,S009,P002,8.0,2025-02-26,43688.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kochi,Kochi,South,224000.0
+1430,S009,P013,5.0,2025-03-17,7100.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,22500.0
+1431,S009,P006,9.0,2025-01-10,50265.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,16200.0
+1432,S009,P008,8.0,2025-01-05,11456.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kochi,Kochi,South,68000.0
+1433,S009,P006,5.0,2025-01-10,9895.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,9000.0
+1434,S009,P010,10.0,2025-03-06,67990.0,Sony Digital Camera,Electronics,42000,RetailMart Kochi,Kochi,South,420000.0
+1435,S009,P008,10.0,2025-03-12,11720.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kochi,Kochi,South,85000.0
+1436,S009,P008,10.0,2025-03-25,35840.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kochi,Kochi,South,85000.0
+1437,S009,P006,10.0,2025-03-02,87140.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,18000.0
+1438,S009,P003,1.0,2025-02-27,2195.0,Boat Wireless Headphones,Accessories,2500,RetailMart Kochi,Kochi,South,2500.0
+1439,S009,P013,6.0,2025-01-11,52596.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,27000.0
+1440,S009,P011,3.0,2025-01-06,13677.0,Mi Power Bank,Accessories,1500,RetailMart Kochi,Kochi,South,4500.0
+1441,S009,P012,8.0,2025-02-26,72688.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kochi,Kochi,South,6400.0
+1442,S009,P009,10.0,2025-01-21,64620.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Kochi,Kochi,South,45000.0
+1443,S009,P006,5.0,2025-02-19,35985.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,9000.0
+1444,S009,P013,6.0,2025-03-28,8142.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,27000.0
+1445,S009,P013,6.0,2025-01-09,35406.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kochi,Kochi,South,27000.0
+1446,S009,P002,9.0,2025-03-28,61497.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kochi,Kochi,South,252000.0
+1447,S009,P005,5.0,2025-03-26,14815.0,Lenovo Tablet,Electronics,22000,RetailMart Kochi,Kochi,South,110000.0
+1448,S009,P006,2.0,2025-03-16,5634.0,Logitech Keyboard,Accessories,1800,RetailMart Kochi,Kochi,South,3600.0
+1449,S009,P015,6.0,2025-02-09,41526.0,Epson Scanner,Electronics,7500,RetailMart Kochi,Kochi,South,45000.0
+1450,S009,P003,10.0,2025-01-11,55720.0,Boat Wireless Headphones,Accessories,2500,RetailMart Kochi,Kochi,South,25000.0
+1451,S010,P009,7.0,2025-03-24,41167.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Kolkata,Kolkata,East,31500.0
+1452,S010,P014,3.0,2025-03-27,27372.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kolkata,Kolkata,East,54000.0
+1453,S010,P002,7.0,2025-03-07,44996.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kolkata,Kolkata,East,196000.0
+1454,S010,P001,6.0,2025-02-09,20718.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,330000.0
+1455,S010,P004,6.0,2025-03-04,21870.0,Apple Smart Watch,Wearables,35000,RetailMart Kolkata,Kolkata,East,210000.0
+1456,S010,P004,3.0,2025-01-20,5292.0,Apple Smart Watch,Wearables,35000,RetailMart Kolkata,Kolkata,East,105000.0
+1457,S010,P005,2.0,2025-03-06,18686.0,Lenovo Tablet,Electronics,22000,RetailMart Kolkata,Kolkata,East,44000.0
+1458,S010,P014,9.0,2025-01-05,54153.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kolkata,Kolkata,East,162000.0
+1459,S010,P015,10.0,2025-01-17,66720.0,Epson Scanner,Electronics,7500,RetailMart Kolkata,Kolkata,East,75000.0
+1460,S010,P003,3.0,2025-01-24,9636.0,Boat Wireless Headphones,Accessories,2500,RetailMart Kolkata,Kolkata,East,7500.0
+1461,S010,P012,8.0,2025-01-06,57848.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kolkata,Kolkata,East,6400.0
+1462,S010,P006,4.0,2025-02-26,20672.0,Logitech Keyboard,Accessories,1800,RetailMart Kolkata,Kolkata,East,7200.0
+1463,S010,P013,8.0,2025-01-30,73992.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,36000.0
+1464,S010,P004,5.0,2025-03-02,18390.0,Apple Smart Watch,Wearables,35000,RetailMart Kolkata,Kolkata,East,175000.0
+1465,S010,P006,10.0,2025-02-26,80640.0,Logitech Keyboard,Accessories,1800,RetailMart Kolkata,Kolkata,East,18000.0
+1466,S010,P013,5.0,2025-02-18,43695.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,22500.0
+1467,S010,P009,7.0,2025-01-21,26397.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Kolkata,Kolkata,East,31500.0
+1468,S010,P013,10.0,2025-01-18,45960.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,45000.0
+1469,S010,P001,8.0,2025-02-17,76680.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,440000.0
+1470,S010,P015,2.0,2025-03-08,5084.0,Epson Scanner,Electronics,7500,RetailMart Kolkata,Kolkata,East,15000.0
+1471,S010,P005,2.0,2025-01-21,9938.0,Lenovo Tablet,Electronics,22000,RetailMart Kolkata,Kolkata,East,44000.0
+1472,S010,P008,9.0,2025-01-19,69003.0,Canon Inkjet Printer,Electronics,8500,RetailMart Kolkata,Kolkata,East,76500.0
+1473,S010,P002,4.0,2025-02-27,24908.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kolkata,Kolkata,East,112000.0
+1474,S010,P015,1.0,2025-02-23,1372.0,Epson Scanner,Electronics,7500,RetailMart Kolkata,Kolkata,East,7500.0
+1475,S010,P007,9.0,2025-02-17,39258.0,HP Wireless Mouse,Accessories,1200,RetailMart Kolkata,Kolkata,East,10800.0
+1476,S010,P007,2.0,2025-02-17,8356.0,HP Wireless Mouse,Accessories,1200,RetailMart Kolkata,Kolkata,East,2400.0
+1477,S010,P001,6.0,2025-01-13,35958.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,330000.0
+1478,S010,P013,3.0,2025-01-18,3381.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,13500.0
+1479,S010,P005,8.0,2025-03-31,22184.0,Lenovo Tablet,Electronics,22000,RetailMart Kolkata,Kolkata,East,176000.0
+1480,S010,P013,8.0,2025-02-27,4688.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,36000.0
+1481,S010,P015,2.0,2025-01-03,9386.0,Epson Scanner,Electronics,7500,RetailMart Kolkata,Kolkata,East,15000.0
+1482,S010,P004,3.0,2025-03-12,27441.0,Apple Smart Watch,Wearables,35000,RetailMart Kolkata,Kolkata,East,105000.0
+1483,S010,P007,2.0,2025-02-06,8786.0,HP Wireless Mouse,Accessories,1200,RetailMart Kolkata,Kolkata,East,2400.0
+1484,S010,P005,2.0,2025-01-07,8812.0,Lenovo Tablet,Electronics,22000,RetailMart Kolkata,Kolkata,East,44000.0
+1485,S010,P007,10.0,2025-02-28,15290.0,HP Wireless Mouse,Accessories,1200,RetailMart Kolkata,Kolkata,East,12000.0
+1486,S010,P002,8.0,2025-03-18,74256.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Kolkata,Kolkata,East,224000.0
+1487,S010,P001,9.0,2025-03-15,40167.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,495000.0
+1488,S010,P012,3.0,2025-02-07,22596.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kolkata,Kolkata,East,2400.0
+1489,S010,P001,10.0,2025-02-15,44410.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,550000.0
+1490,S010,P010,7.0,2025-01-24,13314.0,Sony Digital Camera,Electronics,42000,RetailMart Kolkata,Kolkata,East,294000.0
+1491,S010,P009,6.0,2025-01-09,54708.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Kolkata,Kolkata,East,27000.0
+1492,S010,P009,9.0,2025-03-06,86211.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Kolkata,Kolkata,East,40500.0
+1493,S010,P001,7.0,2025-03-02,8491.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,385000.0
+1494,S010,P011,7.0,2025-02-17,32585.0,Mi Power Bank,Accessories,1500,RetailMart Kolkata,Kolkata,East,10500.0
+1495,S010,P012,1.0,2025-02-15,1606.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kolkata,Kolkata,East,800.0
+1496,S010,P006,4.0,2025-03-26,8792.0,Logitech Keyboard,Accessories,1800,RetailMart Kolkata,Kolkata,East,7200.0
+1497,S010,P013,10.0,2025-02-12,26850.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Kolkata,Kolkata,East,45000.0
+1498,S010,P001,6.0,2025-03-11,36276.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Kolkata,Kolkata,East,330000.0
+1499,S010,P014,3.0,2025-03-29,24336.0,Acer Gaming Monitor,Electronics,18000,RetailMart Kolkata,Kolkata,East,54000.0
+1500,S010,P012,8.0,2025-03-22,27888.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Kolkata,Kolkata,East,6400.0
+1501,S011,P013,3.0,2025-01-09,23994.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,13500.0
+1502,S011,P001,5.0,2025-01-26,6085.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhubaneswar,Bhubaneswar,East,275000.0
+1504,S011,P015,5.0,2025-03-07,35120.0,Epson Scanner,Electronics,7500,RetailMart Bhubaneswar,Bhubaneswar,East,37500.0
+1506,S011,P001,4.0,2025-02-06,25392.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhubaneswar,Bhubaneswar,East,220000.0
+1507,S011,P014,1.0,2025-03-25,5938.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bhubaneswar,Bhubaneswar,East,18000.0
+1508,S011,P005,2.0,2025-02-17,15318.0,Lenovo Tablet,Electronics,22000,RetailMart Bhubaneswar,Bhubaneswar,East,44000.0
+1509,S011,P015,7.0,2025-02-26,47838.0,Epson Scanner,Electronics,7500,RetailMart Bhubaneswar,Bhubaneswar,East,52500.0
+1510,S011,P006,3.0,2025-03-05,25953.0,Logitech Keyboard,Accessories,1800,RetailMart Bhubaneswar,Bhubaneswar,East,5400.0
+1511,S011,P006,9.0,2025-02-04,16677.0,Logitech Keyboard,Accessories,1800,RetailMart Bhubaneswar,Bhubaneswar,East,16200.0
+1512,S011,P012,7.0,2025-01-11,52885.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bhubaneswar,Bhubaneswar,East,5600.0
+1513,S011,P010,3.0,2025-03-11,15939.0,Sony Digital Camera,Electronics,42000,RetailMart Bhubaneswar,Bhubaneswar,East,126000.0
+1514,S011,P006,2.0,2025-01-11,11744.0,Logitech Keyboard,Accessories,1800,RetailMart Bhubaneswar,Bhubaneswar,East,3600.0
+1515,S011,P011,5.0,2025-02-09,39025.0,Mi Power Bank,Accessories,1500,RetailMart Bhubaneswar,Bhubaneswar,East,7500.0
+1516,S011,P010,7.0,2025-01-22,54404.0,Sony Digital Camera,Electronics,42000,RetailMart Bhubaneswar,Bhubaneswar,East,294000.0
+1517,S011,P006,8.0,2025-01-06,50208.0,Logitech Keyboard,Accessories,1800,RetailMart Bhubaneswar,Bhubaneswar,East,14400.0
+1518,S011,P010,7.0,2025-02-05,10073.0,Sony Digital Camera,Electronics,42000,RetailMart Bhubaneswar,Bhubaneswar,East,294000.0
+1519,S011,P002,7.0,2025-02-16,62342.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhubaneswar,Bhubaneswar,East,196000.0
+1520,S011,P013,3.0,2025-01-04,8517.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,13500.0
+1521,S011,P014,10.0,2025-03-28,76790.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bhubaneswar,Bhubaneswar,East,180000.0
+1522,S011,P001,3.0,2025-01-09,13098.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhubaneswar,Bhubaneswar,East,165000.0
+1523,S011,P013,6.0,2025-02-16,40632.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,27000.0
+1524,S011,P010,1.0,2025-03-19,3013.0,Sony Digital Camera,Electronics,42000,RetailMart Bhubaneswar,Bhubaneswar,East,42000.0
+1525,S011,P011,8.0,2025-02-17,52760.0,Mi Power Bank,Accessories,1500,RetailMart Bhubaneswar,Bhubaneswar,East,12000.0
+1526,S011,P008,2.0,2025-03-15,5510.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhubaneswar,Bhubaneswar,East,17000.0
+1527,S011,P009,6.0,2025-02-20,33900.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bhubaneswar,Bhubaneswar,East,27000.0
+1528,S011,P011,5.0,2025-02-01,11790.0,Mi Power Bank,Accessories,1500,RetailMart Bhubaneswar,Bhubaneswar,East,7500.0
+1529,S011,P001,3.0,2025-03-05,26946.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhubaneswar,Bhubaneswar,East,165000.0
+1530,S011,P007,9.0,2025-01-16,43092.0,HP Wireless Mouse,Accessories,1200,RetailMart Bhubaneswar,Bhubaneswar,East,10800.0
+1531,S011,P013,5.0,2025-02-27,20075.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,22500.0
+1532,S011,P010,5.0,2025-03-30,42735.0,Sony Digital Camera,Electronics,42000,RetailMart Bhubaneswar,Bhubaneswar,East,210000.0
+1533,S011,P004,2.0,2025-01-18,3426.0,Apple Smart Watch,Wearables,35000,RetailMart Bhubaneswar,Bhubaneswar,East,70000.0
+1534,S011,P008,3.0,2025-02-26,5814.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhubaneswar,Bhubaneswar,East,25500.0
+1535,S011,P013,6.0,2025-03-27,37152.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,27000.0
+1536,S011,P012,2.0,2025-03-12,18764.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bhubaneswar,Bhubaneswar,East,1600.0
+1537,S011,P005,5.0,2025-01-21,16760.0,Lenovo Tablet,Electronics,22000,RetailMart Bhubaneswar,Bhubaneswar,East,110000.0
+1538,S011,P013,6.0,2025-03-07,25038.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,27000.0
+1539,S011,P002,4.0,2025-01-18,17512.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhubaneswar,Bhubaneswar,East,112000.0
+1540,S011,P013,8.0,2025-01-04,51296.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,36000.0
+1541,S011,P009,10.0,2025-02-17,81570.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bhubaneswar,Bhubaneswar,East,45000.0
+1542,S011,P013,9.0,2025-01-17,17208.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,40500.0
+1543,S011,P002,5.0,2025-02-20,41710.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhubaneswar,Bhubaneswar,East,140000.0
+1544,S011,P009,7.0,2025-02-22,69433.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bhubaneswar,Bhubaneswar,East,31500.0
+1545,S011,P002,3.0,2025-02-10,5145.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhubaneswar,Bhubaneswar,East,84000.0
+1546,S011,P008,8.0,2025-03-29,71808.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhubaneswar,Bhubaneswar,East,68000.0
+1547,S011,P006,0.0,2025-03-12,10443.0,Logitech Keyboard,Accessories,1800,RetailMart Bhubaneswar,Bhubaneswar,East,0.0
+1548,S011,P013,3.0,2025-02-25,26214.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhubaneswar,Bhubaneswar,East,13500.0
+1549,S011,P015,1.0,2025-01-16,8988.0,Epson Scanner,Electronics,7500,RetailMart Bhubaneswar,Bhubaneswar,East,7500.0
+1550,S011,P003,5.0,2025-01-22,15765.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhubaneswar,Bhubaneswar,East,12500.0
+1551,S012,P006,4.0,2025-02-14,36004.0,Logitech Keyboard,Accessories,1800,RetailMart Guwahati,Guwahati,East,7200.0
+1552,S012,P015,5.0,2025-01-11,23025.0,Epson Scanner,Electronics,7500,RetailMart Guwahati,Guwahati,East,37500.0
+1553,S012,P004,9.0,2025-02-05,22950.0,Apple Smart Watch,Wearables,35000,RetailMart Guwahati,Guwahati,East,315000.0
+1554,S012,P011,5.0,2025-03-20,46200.0,Mi Power Bank,Accessories,1500,RetailMart Guwahati,Guwahati,East,7500.0
+1555,S012,P002,9.0,2025-03-24,29358.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Guwahati,Guwahati,East,252000.0
+1557,S012,P011,10.0,2025-03-19,60310.0,Mi Power Bank,Accessories,1500,RetailMart Guwahati,Guwahati,East,15000.0
+1558,S012,P014,10.0,2025-01-06,9640.0,Acer Gaming Monitor,Electronics,18000,RetailMart Guwahati,Guwahati,East,180000.0
+1559,S012,P002,1.0,2025-03-24,9949.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Guwahati,Guwahati,East,28000.0
+1560,S012,P005,4.0,2025-03-15,29300.0,Lenovo Tablet,Electronics,22000,RetailMart Guwahati,Guwahati,East,88000.0
+1561,S012,P010,1.0,2025-03-05,9438.0,Sony Digital Camera,Electronics,42000,RetailMart Guwahati,Guwahati,East,42000.0
+1562,S012,P005,5.0,2025-03-03,22560.0,Lenovo Tablet,Electronics,22000,RetailMart Guwahati,Guwahati,East,110000.0
+1563,S012,P013,7.0,2025-02-08,55510.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Guwahati,Guwahati,East,31500.0
+1564,S012,P002,1.0,2025-01-21,7702.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Guwahati,Guwahati,East,28000.0
+1565,S012,P007,8.0,2025-03-01,30736.0,HP Wireless Mouse,Accessories,1200,RetailMart Guwahati,Guwahati,East,9600.0
+1566,S012,P006,10.0,2025-01-19,56210.0,Logitech Keyboard,Accessories,1800,RetailMart Guwahati,Guwahati,East,18000.0
+1567,S012,P014,6.0,2025-02-14,42192.0,Acer Gaming Monitor,Electronics,18000,RetailMart Guwahati,Guwahati,East,108000.0
+1568,S012,P003,6.0,2025-03-07,58212.0,Boat Wireless Headphones,Accessories,2500,RetailMart Guwahati,Guwahati,East,15000.0
+1569,S012,P002,6.0,2025-01-31,48852.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Guwahati,Guwahati,East,168000.0
+1570,S012,P002,5.0,2025-02-27,22805.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Guwahati,Guwahati,East,140000.0
+1571,S012,P003,2.0,2025-01-07,10508.0,Boat Wireless Headphones,Accessories,2500,RetailMart Guwahati,Guwahati,East,5000.0
+1572,S012,P007,10.0,2025-02-23,45670.0,HP Wireless Mouse,Accessories,1200,RetailMart Guwahati,Guwahati,East,12000.0
+1573,S012,P014,3.0,2025-02-11,29892.0,Acer Gaming Monitor,Electronics,18000,RetailMart Guwahati,Guwahati,East,54000.0
+1574,S012,P012,6.0,2025-01-25,18660.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Guwahati,Guwahati,East,4800.0
+1575,S012,P008,9.0,2025-03-01,78039.0,Canon Inkjet Printer,Electronics,8500,RetailMart Guwahati,Guwahati,East,76500.0
+1576,S012,P015,5.0,2025-03-05,4395.0,Epson Scanner,Electronics,7500,RetailMart Guwahati,Guwahati,East,37500.0
+1579,S012,P001,1.0,2025-02-06,8608.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Guwahati,Guwahati,East,55000.0
+1580,S012,P010,8.0,2025-02-06,74344.0,Sony Digital Camera,Electronics,42000,RetailMart Guwahati,Guwahati,East,336000.0
+1581,S012,P001,2.0,2025-02-25,5388.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Guwahati,Guwahati,East,110000.0
+1583,S012,P006,1.0,2025-02-21,1338.0,Logitech Keyboard,Accessories,1800,RetailMart Guwahati,Guwahati,East,1800.0
+1584,S012,P010,9.0,2025-01-25,57951.0,Sony Digital Camera,Electronics,42000,RetailMart Guwahati,Guwahati,East,378000.0
+1585,S012,P009,5.0,2025-01-10,34145.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Guwahati,Guwahati,East,22500.0
+1586,S012,P009,8.0,2025-03-12,40656.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Guwahati,Guwahati,East,36000.0
+1587,S012,P014,10.0,2025-03-29,24460.0,Acer Gaming Monitor,Electronics,18000,RetailMart Guwahati,Guwahati,East,180000.0
+1588,S012,P003,2.0,2025-02-20,13228.0,Boat Wireless Headphones,Accessories,2500,RetailMart Guwahati,Guwahati,East,5000.0
+1589,S012,P013,6.0,2025-03-13,38940.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Guwahati,Guwahati,East,27000.0
+1590,S012,P013,0.0,2025-01-26,26523.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Guwahati,Guwahati,East,0.0
+1591,S012,P007,9.0,2025-01-06,11178.0,HP Wireless Mouse,Accessories,1200,RetailMart Guwahati,Guwahati,East,10800.0
+1592,S012,P001,3.0,2025-02-12,24783.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Guwahati,Guwahati,East,165000.0
+1593,S012,P009,8.0,2025-01-20,71568.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Guwahati,Guwahati,East,36000.0
+1594,S012,P003,6.0,2025-03-20,34308.0,Boat Wireless Headphones,Accessories,2500,RetailMart Guwahati,Guwahati,East,15000.0
+1595,S012,P003,7.0,2025-03-20,37814.0,Boat Wireless Headphones,Accessories,2500,RetailMart Guwahati,Guwahati,East,17500.0
+1596,S012,P010,6.0,2025-03-06,53106.0,Sony Digital Camera,Electronics,42000,RetailMart Guwahati,Guwahati,East,252000.0
+1597,S012,P009,8.0,2025-03-14,43288.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Guwahati,Guwahati,East,36000.0
+1598,S012,P008,1.0,2025-02-17,5927.0,Canon Inkjet Printer,Electronics,8500,RetailMart Guwahati,Guwahati,East,8500.0
+1599,S012,P011,2.0,2025-02-23,11080.0,Mi Power Bank,Accessories,1500,RetailMart Guwahati,Guwahati,East,3000.0
+1600,S012,P013,1.0,2025-03-18,8275.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Guwahati,Guwahati,East,4500.0
+1601,S013,P005,10.0,2025-03-15,42280.0,Lenovo Tablet,Electronics,22000,RetailMart Lucknow,Lucknow,North,220000.0
+1602,S013,P012,1.0,2025-03-16,8371.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,800.0
+1603,S013,P003,9.0,2025-03-22,60561.0,Boat Wireless Headphones,Accessories,2500,RetailMart Lucknow,Lucknow,North,22500.0
+1604,S013,P003,4.0,2025-01-05,39520.0,Boat Wireless Headphones,Accessories,2500,RetailMart Lucknow,Lucknow,North,10000.0
+1605,S013,P012,2.0,2025-01-25,1620.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,1600.0
+1606,S013,P008,0.0,2025-02-23,17886.0,Canon Inkjet Printer,Electronics,8500,RetailMart Lucknow,Lucknow,North,0.0
+1607,S013,P007,0.0,2025-02-22,34884.0,HP Wireless Mouse,Accessories,1200,RetailMart Lucknow,Lucknow,North,0.0
+1608,S013,P013,10.0,2025-03-02,15200.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Lucknow,Lucknow,North,45000.0
+1609,S013,P012,3.0,2025-03-08,11691.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,2400.0
+1610,S013,P009,6.0,2025-03-26,50022.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Lucknow,Lucknow,North,27000.0
+1611,S013,P009,7.0,2025-02-10,23359.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Lucknow,Lucknow,North,31500.0
+1612,S013,P008,9.0,2025-02-13,85050.0,Canon Inkjet Printer,Electronics,8500,RetailMart Lucknow,Lucknow,North,76500.0
+1613,S013,P006,5.0,2025-03-20,42160.0,Logitech Keyboard,Accessories,1800,RetailMart Lucknow,Lucknow,North,9000.0
+1614,S013,P004,4.0,2025-02-05,38572.0,Apple Smart Watch,Wearables,35000,RetailMart Lucknow,Lucknow,North,140000.0
+1615,S013,P005,4.0,2025-02-08,20940.0,Lenovo Tablet,Electronics,22000,RetailMart Lucknow,Lucknow,North,88000.0
+1616,S013,P012,4.0,2025-03-30,34044.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,3200.0
+1617,S013,P006,8.0,2025-02-14,77464.0,Logitech Keyboard,Accessories,1800,RetailMart Lucknow,Lucknow,North,14400.0
+1618,S013,P015,5.0,2025-02-06,12480.0,Epson Scanner,Electronics,7500,RetailMart Lucknow,Lucknow,North,37500.0
+1619,S013,P010,9.0,2025-02-18,62676.0,Sony Digital Camera,Electronics,42000,RetailMart Lucknow,Lucknow,North,378000.0
+1620,S013,P014,6.0,2025-01-19,31548.0,Acer Gaming Monitor,Electronics,18000,RetailMart Lucknow,Lucknow,North,108000.0
+1621,S013,P001,5.0,2025-01-11,30870.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Lucknow,Lucknow,North,275000.0
+1622,S013,P015,8.0,2025-03-25,37608.0,Epson Scanner,Electronics,7500,RetailMart Lucknow,Lucknow,North,60000.0
+1623,S013,P012,8.0,2025-01-28,30480.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,6400.0
+1624,S013,P014,9.0,2025-02-04,87372.0,Acer Gaming Monitor,Electronics,18000,RetailMart Lucknow,Lucknow,North,162000.0
+1625,S013,P012,5.0,2025-01-18,11445.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,4000.0
+1626,S013,P010,10.0,2025-01-31,44720.0,Sony Digital Camera,Electronics,42000,RetailMart Lucknow,Lucknow,North,420000.0
+1627,S013,P001,9.0,2025-01-29,38826.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Lucknow,Lucknow,North,495000.0
+1628,S013,P001,2.0,2025-02-22,11822.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Lucknow,Lucknow,North,110000.0
+1629,S013,P012,8.0,2025-01-13,22016.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,6400.0
+1630,S013,P001,9.0,2025-01-21,64494.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Lucknow,Lucknow,North,495000.0
+1631,S013,P011,8.0,2025-03-03,30136.0,Mi Power Bank,Accessories,1500,RetailMart Lucknow,Lucknow,North,12000.0
+1632,S013,P013,5.0,2025-02-11,25880.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Lucknow,Lucknow,North,22500.0
+1633,S013,P011,1.0,2025-01-12,9906.0,Mi Power Bank,Accessories,1500,RetailMart Lucknow,Lucknow,North,1500.0
+1634,S013,P004,9.0,2025-01-05,30312.0,Apple Smart Watch,Wearables,35000,RetailMart Lucknow,Lucknow,North,315000.0
+1635,S013,P007,3.0,2025-01-05,21012.0,HP Wireless Mouse,Accessories,1200,RetailMart Lucknow,Lucknow,North,3600.0
+1636,S013,P013,8.0,2025-01-24,41936.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Lucknow,Lucknow,North,36000.0
+1637,S013,P015,1.0,2025-01-02,5388.0,Epson Scanner,Electronics,7500,RetailMart Lucknow,Lucknow,North,7500.0
+1638,S013,P010,10.0,2025-01-14,59890.0,Sony Digital Camera,Electronics,42000,RetailMart Lucknow,Lucknow,North,420000.0
+1639,S013,P005,8.0,2025-03-24,75208.0,Lenovo Tablet,Electronics,22000,RetailMart Lucknow,Lucknow,North,176000.0
+1640,S013,P009,8.0,2025-01-18,70088.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Lucknow,Lucknow,North,36000.0
+1641,S013,P008,5.0,2025-01-25,11725.0,Canon Inkjet Printer,Electronics,8500,RetailMart Lucknow,Lucknow,North,42500.0
+1642,S013,P006,3.0,2025-02-28,14145.0,Logitech Keyboard,Accessories,1800,RetailMart Lucknow,Lucknow,North,5400.0
+1643,S013,P012,3.0,2025-01-02,18069.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Lucknow,Lucknow,North,2400.0
+1644,S013,P013,5.0,2025-03-14,18320.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Lucknow,Lucknow,North,22500.0
+1645,S013,P003,10.0,2025-03-23,71430.0,Boat Wireless Headphones,Accessories,2500,RetailMart Lucknow,Lucknow,North,25000.0
+1646,S013,P014,7.0,2025-03-07,41104.0,Acer Gaming Monitor,Electronics,18000,RetailMart Lucknow,Lucknow,North,126000.0
+1647,S013,P002,7.0,2025-03-27,14434.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Lucknow,Lucknow,North,196000.0
+1648,S013,P003,3.0,2025-03-03,17403.0,Boat Wireless Headphones,Accessories,2500,RetailMart Lucknow,Lucknow,North,7500.0
+1649,S013,P015,4.0,2025-01-01,19088.0,Epson Scanner,Electronics,7500,RetailMart Lucknow,Lucknow,North,30000.0
+1650,S013,P007,4.0,2025-02-27,19496.0,HP Wireless Mouse,Accessories,1200,RetailMart Lucknow,Lucknow,North,4800.0
+1651,S014,P006,5.0,2025-03-16,49430.0,Logitech Keyboard,Accessories,1800,RetailMart Chandigarh,Chandigarh,North,9000.0
+1652,S014,P001,5.0,2025-03-25,31950.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chandigarh,Chandigarh,North,275000.0
+1653,S014,P012,4.0,2025-01-08,9744.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Chandigarh,Chandigarh,North,3200.0
+1654,S014,P008,5.0,2025-01-21,35710.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,42500.0
+1655,S014,P011,9.0,2025-02-09,21807.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,13500.0
+1656,S014,P011,5.0,2025-02-17,20590.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,7500.0
+1657,S014,P004,3.0,2025-03-03,9027.0,Apple Smart Watch,Wearables,35000,RetailMart Chandigarh,Chandigarh,North,105000.0
+1658,S014,P008,10.0,2025-02-17,73130.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,85000.0
+1659,S014,P012,9.0,2025-03-02,83754.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Chandigarh,Chandigarh,North,7200.0
+1660,S014,P013,4.0,2025-02-01,7364.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chandigarh,Chandigarh,North,18000.0
+1661,S014,P009,8.0,2025-03-09,51416.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Chandigarh,Chandigarh,North,36000.0
+1662,S014,P002,10.0,2025-01-15,15110.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chandigarh,Chandigarh,North,280000.0
+1663,S014,P014,9.0,2025-03-06,34308.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chandigarh,Chandigarh,North,162000.0
+1664,S014,P010,9.0,2025-01-20,28755.0,Sony Digital Camera,Electronics,42000,RetailMart Chandigarh,Chandigarh,North,378000.0
+1665,S014,P006,9.0,2025-02-26,21636.0,Logitech Keyboard,Accessories,1800,RetailMart Chandigarh,Chandigarh,North,16200.0
+1666,S014,P011,4.0,2025-03-16,34032.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,6000.0
+1667,S014,P002,9.0,2025-02-27,12699.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chandigarh,Chandigarh,North,252000.0
+1668,S014,P008,3.0,2025-03-07,21918.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,25500.0
+1669,S014,P008,10.0,2025-01-08,96550.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,85000.0
+1670,S014,P008,5.0,2025-01-03,34935.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,42500.0
+1671,S014,P005,1.0,2025-01-28,9975.0,Lenovo Tablet,Electronics,22000,RetailMart Chandigarh,Chandigarh,North,22000.0
+1672,S014,P002,1.0,2025-02-24,6144.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chandigarh,Chandigarh,North,28000.0
+1673,S014,P012,2.0,2025-03-11,2974.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Chandigarh,Chandigarh,North,1600.0
+1674,S014,P015,2.0,2025-03-02,2038.0,Epson Scanner,Electronics,7500,RetailMart Chandigarh,Chandigarh,North,15000.0
+1675,S014,P005,7.0,2025-01-24,19026.0,Lenovo Tablet,Electronics,22000,RetailMart Chandigarh,Chandigarh,North,154000.0
+1676,S014,P013,7.0,2025-02-17,47362.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chandigarh,Chandigarh,North,31500.0
+1677,S014,P008,7.0,2025-02-18,12698.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,59500.0
+1678,S014,P011,9.0,2025-01-18,55773.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,13500.0
+1679,S014,P002,3.0,2025-03-10,20817.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chandigarh,Chandigarh,North,84000.0
+1680,S014,P009,3.0,2025-01-29,1668.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Chandigarh,Chandigarh,North,13500.0
+1681,S014,P013,1.0,2025-02-08,8085.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chandigarh,Chandigarh,North,4500.0
+1682,S014,P011,9.0,2025-02-24,82935.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,13500.0
+1683,S014,P007,4.0,2025-02-01,32184.0,HP Wireless Mouse,Accessories,1200,RetailMart Chandigarh,Chandigarh,North,4800.0
+1684,S014,P006,3.0,2025-02-05,10764.0,Logitech Keyboard,Accessories,1800,RetailMart Chandigarh,Chandigarh,North,5400.0
+1685,S014,P015,2.0,2025-01-05,14736.0,Epson Scanner,Electronics,7500,RetailMart Chandigarh,Chandigarh,North,15000.0
+1686,S014,P010,1.0,2025-01-31,3876.0,Sony Digital Camera,Electronics,42000,RetailMart Chandigarh,Chandigarh,North,42000.0
+1687,S014,P002,2.0,2025-03-18,2100.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Chandigarh,Chandigarh,North,56000.0
+1688,S014,P008,10.0,2025-03-28,12970.0,Canon Inkjet Printer,Electronics,8500,RetailMart Chandigarh,Chandigarh,North,85000.0
+1689,S014,P004,1.0,2025-02-21,7691.0,Apple Smart Watch,Wearables,35000,RetailMart Chandigarh,Chandigarh,North,35000.0
+1690,S014,P004,9.0,2025-01-28,12816.0,Apple Smart Watch,Wearables,35000,RetailMart Chandigarh,Chandigarh,North,315000.0
+1691,S014,P003,9.0,2025-02-07,39024.0,Boat Wireless Headphones,Accessories,2500,RetailMart Chandigarh,Chandigarh,North,22500.0
+1692,S014,P014,10.0,2025-02-10,99610.0,Acer Gaming Monitor,Electronics,18000,RetailMart Chandigarh,Chandigarh,North,180000.0
+1693,S014,P010,6.0,2025-01-31,32664.0,Sony Digital Camera,Electronics,42000,RetailMart Chandigarh,Chandigarh,North,252000.0
+1694,S014,P015,3.0,2025-03-26,27120.0,Epson Scanner,Electronics,7500,RetailMart Chandigarh,Chandigarh,North,22500.0
+1695,S014,P004,7.0,2025-02-08,35056.0,Apple Smart Watch,Wearables,35000,RetailMart Chandigarh,Chandigarh,North,245000.0
+1696,S014,P001,9.0,2025-03-17,30321.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chandigarh,Chandigarh,North,495000.0
+1697,S014,P011,7.0,2025-03-13,60340.0,Mi Power Bank,Accessories,1500,RetailMart Chandigarh,Chandigarh,North,10500.0
+1698,S014,P001,6.0,2025-03-24,40464.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Chandigarh,Chandigarh,North,330000.0
+1699,S014,P013,9.0,2025-02-10,65889.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Chandigarh,Chandigarh,North,40500.0
+1700,S014,P007,3.0,2025-02-08,20001.0,HP Wireless Mouse,Accessories,1200,RetailMart Chandigarh,Chandigarh,North,3600.0
+1701,S015,P003,9.0,2025-03-02,40032.0,Boat Wireless Headphones,Accessories,2500,RetailMart Indore,Indore,Central,22500.0
+1702,S015,P014,4.0,2025-02-08,11460.0,Acer Gaming Monitor,Electronics,18000,RetailMart Indore,Indore,Central,72000.0
+1703,S015,P013,8.0,2025-01-08,77712.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Indore,Indore,Central,36000.0
+1704,S015,P007,7.0,2025-03-13,64281.0,HP Wireless Mouse,Accessories,1200,RetailMart Indore,Indore,Central,8400.0
+1705,S015,P003,7.0,2025-02-01,32739.0,Boat Wireless Headphones,Accessories,2500,RetailMart Indore,Indore,Central,17500.0
+1706,S015,P004,6.0,2025-03-24,10770.0,Apple Smart Watch,Wearables,35000,RetailMart Indore,Indore,Central,210000.0
+1707,S015,P015,8.0,2025-02-17,16112.0,Epson Scanner,Electronics,7500,RetailMart Indore,Indore,Central,60000.0
+1708,S015,P009,4.0,2025-01-07,19592.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Indore,Indore,Central,18000.0
+1709,S015,P007,10.0,2025-03-19,11470.0,HP Wireless Mouse,Accessories,1200,RetailMart Indore,Indore,Central,12000.0
+1710,S015,P014,2.0,2025-01-25,19312.0,Acer Gaming Monitor,Electronics,18000,RetailMart Indore,Indore,Central,36000.0
+1711,S015,P004,8.0,2025-01-27,47640.0,Apple Smart Watch,Wearables,35000,RetailMart Indore,Indore,Central,280000.0
+1712,S015,P005,1.0,2025-01-28,3613.0,Lenovo Tablet,Electronics,22000,RetailMart Indore,Indore,Central,22000.0
+1713,S015,P012,2.0,2025-03-03,8948.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,1600.0
+1714,S015,P012,10.0,2025-01-27,69980.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,8000.0
+1715,S015,P015,0.0,2025-03-12,23076.0,Epson Scanner,Electronics,7500,RetailMart Indore,Indore,Central,0.0
+1716,S015,P013,5.0,2025-02-18,40695.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Indore,Indore,Central,22500.0
+1717,S015,P009,6.0,2025-02-09,28710.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Indore,Indore,Central,27000.0
+1719,S015,P002,8.0,2025-02-10,30624.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Indore,Indore,Central,224000.0
+1720,S015,P006,6.0,2025-02-22,7494.0,Logitech Keyboard,Accessories,1800,RetailMart Indore,Indore,Central,10800.0
+1722,S015,P005,9.0,2025-03-16,89892.0,Lenovo Tablet,Electronics,22000,RetailMart Indore,Indore,Central,198000.0
+1723,S015,P012,7.0,2025-02-07,20979.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,5600.0
+1724,S015,P004,6.0,2025-01-30,40338.0,Apple Smart Watch,Wearables,35000,RetailMart Indore,Indore,Central,210000.0
+1725,S015,P010,4.0,2025-03-05,38084.0,Sony Digital Camera,Electronics,42000,RetailMart Indore,Indore,Central,168000.0
+1726,S015,P011,6.0,2025-02-02,51030.0,Mi Power Bank,Accessories,1500,RetailMart Indore,Indore,Central,9000.0
+1727,S015,P012,8.0,2025-02-28,26048.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,6400.0
+1728,S015,P012,6.0,2025-01-22,16758.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,4800.0
+1729,S015,P012,9.0,2025-03-04,31635.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,7200.0
+1730,S015,P015,9.0,2025-03-24,13158.0,Epson Scanner,Electronics,7500,RetailMart Indore,Indore,Central,67500.0
+1731,S015,P009,1.0,2025-01-10,1294.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Indore,Indore,Central,4500.0
+1732,S015,P013,1.0,2025-02-22,2752.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Indore,Indore,Central,4500.0
+1733,S015,P014,4.0,2025-01-09,11896.0,Acer Gaming Monitor,Electronics,18000,RetailMart Indore,Indore,Central,72000.0
+1734,S015,P001,4.0,2025-03-06,31884.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Indore,Indore,Central,220000.0
+1735,S015,P006,1.0,2025-03-21,8416.0,Logitech Keyboard,Accessories,1800,RetailMart Indore,Indore,Central,1800.0
+1736,S015,P011,8.0,2025-01-03,4864.0,Mi Power Bank,Accessories,1500,RetailMart Indore,Indore,Central,12000.0
+1737,S015,P009,9.0,2025-02-22,6246.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Indore,Indore,Central,40500.0
+1738,S015,P001,9.0,2025-02-05,83493.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Indore,Indore,Central,495000.0
+1739,S015,P005,1.0,2025-03-06,7554.0,Lenovo Tablet,Electronics,22000,RetailMart Indore,Indore,Central,22000.0
+1740,S015,P013,3.0,2025-01-14,6234.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Indore,Indore,Central,13500.0
+1741,S015,P009,3.0,2025-01-31,10932.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Indore,Indore,Central,13500.0
+1742,S015,P010,9.0,2025-02-02,56763.0,Sony Digital Camera,Electronics,42000,RetailMart Indore,Indore,Central,378000.0
+1743,S015,P005,7.0,2025-01-11,46284.0,Lenovo Tablet,Electronics,22000,RetailMart Indore,Indore,Central,154000.0
+1744,S015,P007,8.0,2025-03-14,35872.0,HP Wireless Mouse,Accessories,1200,RetailMart Indore,Indore,Central,9600.0
+1745,S015,P012,4.0,2025-02-08,7280.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Indore,Indore,Central,3200.0
+1746,S015,P011,1.0,2025-01-12,7140.0,Mi Power Bank,Accessories,1500,RetailMart Indore,Indore,Central,1500.0
+1747,S015,P007,7.0,2025-03-12,58086.0,HP Wireless Mouse,Accessories,1200,RetailMart Indore,Indore,Central,8400.0
+1748,S015,P001,1.0,2025-03-31,3307.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Indore,Indore,Central,55000.0
+1749,S015,P002,8.0,2025-02-25,47416.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Indore,Indore,Central,224000.0
+1750,S015,P010,2.0,2025-03-09,2394.0,Sony Digital Camera,Electronics,42000,RetailMart Indore,Indore,Central,84000.0
+1751,S016,P004,4.0,2025-03-30,39144.0,Apple Smart Watch,Wearables,35000,RetailMart Bhopal,Bhopal,Central,140000.0
+1752,S016,P008,5.0,2025-01-06,8590.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhopal,Bhopal,Central,42500.0
+1753,S016,P011,5.0,2025-03-11,48660.0,Mi Power Bank,Accessories,1500,RetailMart Bhopal,Bhopal,Central,7500.0
+1754,S016,P011,1.0,2025-01-23,5652.0,Mi Power Bank,Accessories,1500,RetailMart Bhopal,Bhopal,Central,1500.0
+1755,S016,P001,0.0,2025-03-17,11448.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhopal,Bhopal,Central,0.0
+1756,S016,P013,0.0,2025-01-10,37821.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhopal,Bhopal,Central,0.0
+1757,S016,P003,10.0,2025-01-31,97840.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,25000.0
+1758,S016,P014,7.0,2025-03-28,65492.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bhopal,Bhopal,Central,126000.0
+1759,S016,P006,7.0,2025-01-18,12488.0,Logitech Keyboard,Accessories,1800,RetailMart Bhopal,Bhopal,Central,12600.0
+1760,S016,P009,6.0,2025-01-07,12600.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Bhopal,Bhopal,Central,27000.0
+1761,S016,P007,4.0,2025-01-10,24320.0,HP Wireless Mouse,Accessories,1200,RetailMart Bhopal,Bhopal,Central,4800.0
+1762,S016,P010,10.0,2025-03-18,69990.0,Sony Digital Camera,Electronics,42000,RetailMart Bhopal,Bhopal,Central,420000.0
+1763,S016,P013,6.0,2025-01-04,29868.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhopal,Bhopal,Central,27000.0
+1764,S016,P013,8.0,2025-03-04,33896.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhopal,Bhopal,Central,36000.0
+1765,S016,P006,9.0,2025-02-18,68175.0,Logitech Keyboard,Accessories,1800,RetailMart Bhopal,Bhopal,Central,16200.0
+1766,S016,P003,10.0,2025-03-26,67270.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,25000.0
+1767,S016,P002,10.0,2025-02-07,45370.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhopal,Bhopal,Central,280000.0
+1768,S016,P012,2.0,2025-01-11,9780.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bhopal,Bhopal,Central,1600.0
+1769,S016,P003,7.0,2025-03-23,21189.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,17500.0
+1770,S016,P012,7.0,2025-02-10,44863.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bhopal,Bhopal,Central,5600.0
+1771,S016,P002,2.0,2025-01-01,11100.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Bhopal,Bhopal,Central,56000.0
+1772,S016,P008,6.0,2025-02-04,13044.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhopal,Bhopal,Central,51000.0
+1773,S016,P003,2.0,2025-01-24,15122.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,5000.0
+1774,S016,P008,9.0,2025-03-13,80055.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhopal,Bhopal,Central,76500.0
+1775,S016,P007,2.0,2025-01-04,3936.0,HP Wireless Mouse,Accessories,1200,RetailMart Bhopal,Bhopal,Central,2400.0
+1776,S016,P006,9.0,2025-01-12,52335.0,Logitech Keyboard,Accessories,1800,RetailMart Bhopal,Bhopal,Central,16200.0
+1777,S016,P014,7.0,2025-01-02,36967.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bhopal,Bhopal,Central,126000.0
+1778,S016,P007,7.0,2025-01-11,67669.0,HP Wireless Mouse,Accessories,1200,RetailMart Bhopal,Bhopal,Central,8400.0
+1779,S016,P015,4.0,2025-03-15,36148.0,Epson Scanner,Electronics,7500,RetailMart Bhopal,Bhopal,Central,30000.0
+1780,S016,P003,7.0,2025-01-22,19418.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,17500.0
+1781,S016,P005,5.0,2025-02-04,42895.0,Lenovo Tablet,Electronics,22000,RetailMart Bhopal,Bhopal,Central,110000.0
+1782,S016,P003,2.0,2025-01-22,15242.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,5000.0
+1783,S016,P005,0.0,2025-02-08,59031.0,Lenovo Tablet,Electronics,22000,RetailMart Bhopal,Bhopal,Central,0.0
+1784,S016,P013,2.0,2025-02-16,9246.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhopal,Bhopal,Central,9000.0
+1785,S016,P004,8.0,2025-03-18,29624.0,Apple Smart Watch,Wearables,35000,RetailMart Bhopal,Bhopal,Central,280000.0
+1786,S016,P008,2.0,2025-01-18,10982.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhopal,Bhopal,Central,17000.0
+1787,S016,P001,7.0,2025-02-12,47068.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Bhopal,Bhopal,Central,385000.0
+1788,S016,P013,6.0,2025-02-26,35904.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Bhopal,Bhopal,Central,27000.0
+1789,S016,P007,10.0,2025-01-18,54220.0,HP Wireless Mouse,Accessories,1200,RetailMart Bhopal,Bhopal,Central,12000.0
+1790,S016,P006,10.0,2025-03-30,37900.0,Logitech Keyboard,Accessories,1800,RetailMart Bhopal,Bhopal,Central,18000.0
+1791,S016,P008,6.0,2025-01-23,42144.0,Canon Inkjet Printer,Electronics,8500,RetailMart Bhopal,Bhopal,Central,51000.0
+1792,S016,P006,5.0,2025-03-30,42720.0,Logitech Keyboard,Accessories,1800,RetailMart Bhopal,Bhopal,Central,9000.0
+1793,S016,P010,4.0,2025-02-11,26644.0,Sony Digital Camera,Electronics,42000,RetailMart Bhopal,Bhopal,Central,168000.0
+1794,S016,P005,7.0,2025-02-16,16555.0,Lenovo Tablet,Electronics,22000,RetailMart Bhopal,Bhopal,Central,154000.0
+1795,S016,P015,10.0,2025-01-26,94390.0,Epson Scanner,Electronics,7500,RetailMart Bhopal,Bhopal,Central,75000.0
+1796,S016,P003,9.0,2025-01-04,72567.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,22500.0
+1797,S016,P012,4.0,2025-02-26,21092.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Bhopal,Bhopal,Central,3200.0
+1798,S016,P014,2.0,2025-02-22,17360.0,Acer Gaming Monitor,Electronics,18000,RetailMart Bhopal,Bhopal,Central,36000.0
+1799,S016,P003,5.0,2025-01-31,23195.0,Boat Wireless Headphones,Accessories,2500,RetailMart Bhopal,Bhopal,Central,12500.0
+1800,S016,P011,3.0,2025-02-24,20028.0,Mi Power Bank,Accessories,1500,RetailMart Bhopal,Bhopal,Central,4500.0
+1801,S017,P002,8.0,2025-03-18,66808.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Patna,Patna,East,224000.0
+1802,S017,P010,7.0,2025-03-10,61600.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,294000.0
+1803,S017,P015,7.0,2025-03-11,7714.0,Epson Scanner,Electronics,7500,RetailMart Patna,Patna,East,52500.0
+1804,S017,P013,6.0,2025-03-31,55776.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Patna,Patna,East,27000.0
+1805,S017,P010,2.0,2025-01-14,9134.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,84000.0
+1806,S017,P011,6.0,2025-01-22,7350.0,Mi Power Bank,Accessories,1500,RetailMart Patna,Patna,East,9000.0
+1807,S017,P010,7.0,2025-02-12,52864.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,294000.0
+1808,S017,P002,1.0,2025-01-13,4739.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Patna,Patna,East,28000.0
+1809,S017,P004,9.0,2025-03-08,86778.0,Apple Smart Watch,Wearables,35000,RetailMart Patna,Patna,East,315000.0
+1810,S017,P010,10.0,2025-01-29,78030.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,420000.0
+1811,S017,P006,0.0,2025-03-01,60893.0,Logitech Keyboard,Accessories,1800,RetailMart Patna,Patna,East,0.0
+1812,S017,P003,6.0,2025-01-04,50454.0,Boat Wireless Headphones,Accessories,2500,RetailMart Patna,Patna,East,15000.0
+1813,S017,P002,5.0,2025-02-23,9530.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Patna,Patna,East,140000.0
+1814,S017,P002,3.0,2025-02-14,16830.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Patna,Patna,East,84000.0
+1815,S017,P006,8.0,2025-01-27,72296.0,Logitech Keyboard,Accessories,1800,RetailMart Patna,Patna,East,14400.0
+1816,S017,P008,6.0,2025-03-02,12594.0,Canon Inkjet Printer,Electronics,8500,RetailMart Patna,Patna,East,51000.0
+1817,S017,P008,0.0,2025-02-10,12800.0,Canon Inkjet Printer,Electronics,8500,RetailMart Patna,Patna,East,0.0
+1818,S017,P005,1.0,2025-01-15,870.0,Lenovo Tablet,Electronics,22000,RetailMart Patna,Patna,East,22000.0
+1819,S017,P014,6.0,2025-03-24,13746.0,Acer Gaming Monitor,Electronics,18000,RetailMart Patna,Patna,East,108000.0
+1820,S017,P011,3.0,2025-02-01,26862.0,Mi Power Bank,Accessories,1500,RetailMart Patna,Patna,East,4500.0
+1821,S017,P003,9.0,2025-01-21,53298.0,Boat Wireless Headphones,Accessories,2500,RetailMart Patna,Patna,East,22500.0
+1822,S017,P009,7.0,2025-03-01,30086.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Patna,Patna,East,31500.0
+1823,S017,P013,7.0,2025-03-22,24654.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Patna,Patna,East,31500.0
+1824,S017,P003,7.0,2025-02-20,6846.0,Boat Wireless Headphones,Accessories,2500,RetailMart Patna,Patna,East,17500.0
+1825,S017,P012,10.0,2025-01-26,78650.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Patna,Patna,East,8000.0
+1826,S017,P010,0.0,2025-02-19,4004.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,0.0
+1827,S017,P012,4.0,2025-01-27,20240.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Patna,Patna,East,3200.0
+1828,S017,P013,2.0,2025-03-15,4334.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Patna,Patna,East,9000.0
+1829,S017,P013,9.0,2025-01-24,58437.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Patna,Patna,East,40500.0
+1831,S017,P005,8.0,2025-03-09,45072.0,Lenovo Tablet,Electronics,22000,RetailMart Patna,Patna,East,176000.0
+1832,S017,P010,7.0,2025-03-20,48517.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,294000.0
+1833,S017,P010,2.0,2025-02-14,12532.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,84000.0
+1834,S017,P014,8.0,2025-03-21,26608.0,Acer Gaming Monitor,Electronics,18000,RetailMart Patna,Patna,East,144000.0
+1835,S017,P014,5.0,2025-03-20,9440.0,Acer Gaming Monitor,Electronics,18000,RetailMart Patna,Patna,East,90000.0
+1836,S017,P011,0.0,2025-02-10,7293.0,Mi Power Bank,Accessories,1500,RetailMart Patna,Patna,East,0.0
+1837,S017,P004,5.0,2025-01-15,17495.0,Apple Smart Watch,Wearables,35000,RetailMart Patna,Patna,East,175000.0
+1838,S017,P006,3.0,2025-03-07,20592.0,Logitech Keyboard,Accessories,1800,RetailMart Patna,Patna,East,5400.0
+1839,S017,P007,10.0,2025-01-18,99170.0,HP Wireless Mouse,Accessories,1200,RetailMart Patna,Patna,East,12000.0
+1840,S017,P007,7.0,2025-01-24,59311.0,HP Wireless Mouse,Accessories,1200,RetailMart Patna,Patna,East,8400.0
+1841,S017,P011,9.0,2025-03-30,30042.0,Mi Power Bank,Accessories,1500,RetailMart Patna,Patna,East,13500.0
+1842,S017,P009,3.0,2025-03-04,15696.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Patna,Patna,East,13500.0
+1843,S017,P003,3.0,2025-02-10,23667.0,Boat Wireless Headphones,Accessories,2500,RetailMart Patna,Patna,East,7500.0
+1844,S017,P010,1.0,2025-02-15,657.0,Sony Digital Camera,Electronics,42000,RetailMart Patna,Patna,East,42000.0
+1845,S017,P008,3.0,2025-01-25,20370.0,Canon Inkjet Printer,Electronics,8500,RetailMart Patna,Patna,East,25500.0
+1846,S017,P009,9.0,2025-03-25,77481.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Patna,Patna,East,40500.0
+1847,S017,P007,8.0,2025-02-23,62176.0,HP Wireless Mouse,Accessories,1200,RetailMart Patna,Patna,East,9600.0
+1848,S017,P008,3.0,2025-01-11,29289.0,Canon Inkjet Printer,Electronics,8500,RetailMart Patna,Patna,East,25500.0
+1849,S017,P001,4.0,2025-02-07,4140.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Patna,Patna,East,220000.0
+1850,S017,P005,4.0,2025-03-10,20916.0,Lenovo Tablet,Electronics,22000,RetailMart Patna,Patna,East,88000.0
+1851,S018,P003,8.0,2025-03-14,68920.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,20000.0
+1852,S018,P009,9.0,2025-01-15,88947.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ranchi,Ranchi,East,40500.0
+1853,S018,P002,5.0,2025-03-11,32550.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ranchi,Ranchi,East,140000.0
+1854,S018,P009,1.0,2025-02-26,9451.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ranchi,Ranchi,East,4500.0
+1855,S018,P004,7.0,2025-01-14,31885.0,Apple Smart Watch,Wearables,35000,RetailMart Ranchi,Ranchi,East,245000.0
+1856,S018,P005,1.0,2025-02-27,4805.0,Lenovo Tablet,Electronics,22000,RetailMart Ranchi,Ranchi,East,22000.0
+1858,S018,P013,4.0,2025-01-27,24976.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Ranchi,Ranchi,East,18000.0
+1859,S018,P014,10.0,2025-03-22,75150.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,180000.0
+1860,S018,P003,0.0,2025-01-18,38850.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,0.0
+1861,S018,P014,4.0,2025-01-08,39360.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,72000.0
+1862,S018,P006,9.0,2025-02-05,83943.0,Logitech Keyboard,Accessories,1800,RetailMart Ranchi,Ranchi,East,16200.0
+1863,S018,P003,6.0,2025-02-07,31440.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,15000.0
+1864,S018,P010,5.0,2025-03-07,10300.0,Sony Digital Camera,Electronics,42000,RetailMart Ranchi,Ranchi,East,210000.0
+1865,S018,P003,7.0,2025-01-08,35301.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,17500.0
+1866,S018,P014,0.0,2025-03-31,8022.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,0.0
+1867,S018,P004,0.0,2025-02-11,13665.0,Apple Smart Watch,Wearables,35000,RetailMart Ranchi,Ranchi,East,0.0
+1868,S018,P013,7.0,2025-03-04,19803.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Ranchi,Ranchi,East,31500.0
+1869,S018,P010,5.0,2025-03-22,36430.0,Sony Digital Camera,Electronics,42000,RetailMart Ranchi,Ranchi,East,210000.0
+1870,S018,P007,8.0,2025-01-10,16200.0,HP Wireless Mouse,Accessories,1200,RetailMart Ranchi,Ranchi,East,9600.0
+1871,S018,P007,9.0,2025-02-05,58914.0,HP Wireless Mouse,Accessories,1200,RetailMart Ranchi,Ranchi,East,10800.0
+1872,S018,P008,8.0,2025-02-11,4320.0,Canon Inkjet Printer,Electronics,8500,RetailMart Ranchi,Ranchi,East,68000.0
+1873,S018,P014,2.0,2025-02-28,12738.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,36000.0
+1874,S018,P014,2.0,2025-03-10,14032.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,36000.0
+1875,S018,P004,7.0,2025-01-28,60235.0,Apple Smart Watch,Wearables,35000,RetailMart Ranchi,Ranchi,East,245000.0
+1876,S018,P005,6.0,2025-02-06,36198.0,Lenovo Tablet,Electronics,22000,RetailMart Ranchi,Ranchi,East,132000.0
+1877,S018,P009,10.0,2025-01-17,97750.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ranchi,Ranchi,East,45000.0
+1878,S018,P014,8.0,2025-02-13,10344.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,144000.0
+1879,S018,P001,2.0,2025-03-22,16058.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Ranchi,Ranchi,East,110000.0
+1880,S018,P001,2.0,2025-01-21,15460.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Ranchi,Ranchi,East,110000.0
+1881,S018,P008,1.0,2025-02-24,3814.0,Canon Inkjet Printer,Electronics,8500,RetailMart Ranchi,Ranchi,East,8500.0
+1882,S018,P012,3.0,2025-03-25,16335.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,2400.0
+1883,S018,P003,5.0,2025-01-12,32025.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,12500.0
+1884,S018,P005,2.0,2025-02-17,6422.0,Lenovo Tablet,Electronics,22000,RetailMart Ranchi,Ranchi,East,44000.0
+1885,S018,P001,7.0,2025-03-22,38535.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Ranchi,Ranchi,East,385000.0
+1886,S018,P012,4.0,2025-02-24,7976.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,3200.0
+1887,S018,P012,2.0,2025-01-01,7992.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,1600.0
+1888,S018,P008,2.0,2025-01-17,8410.0,Canon Inkjet Printer,Electronics,8500,RetailMart Ranchi,Ranchi,East,17000.0
+1889,S018,P009,8.0,2025-01-02,5056.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Ranchi,Ranchi,East,36000.0
+1890,S018,P012,6.0,2025-01-16,44514.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,4800.0
+1891,S018,P012,3.0,2025-03-03,4980.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,2400.0
+1892,S018,P004,7.0,2025-01-12,15246.0,Apple Smart Watch,Wearables,35000,RetailMart Ranchi,Ranchi,East,245000.0
+1893,S018,P002,6.0,2025-02-17,32412.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ranchi,Ranchi,East,168000.0
+1894,S018,P003,7.0,2025-01-18,19880.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,17500.0
+1895,S018,P002,9.0,2025-03-14,5742.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Ranchi,Ranchi,East,252000.0
+1896,S018,P010,3.0,2025-02-26,18759.0,Sony Digital Camera,Electronics,42000,RetailMart Ranchi,Ranchi,East,126000.0
+1897,S018,P012,4.0,2025-03-22,11920.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Ranchi,Ranchi,East,3200.0
+1898,S018,P015,7.0,2025-03-20,54236.0,Epson Scanner,Electronics,7500,RetailMart Ranchi,Ranchi,East,52500.0
+1899,S018,P014,4.0,2025-01-12,8584.0,Acer Gaming Monitor,Electronics,18000,RetailMart Ranchi,Ranchi,East,72000.0
+1900,S018,P003,2.0,2025-03-17,13582.0,Boat Wireless Headphones,Accessories,2500,RetailMart Ranchi,Ranchi,East,5000.0
+1901,S019,P006,7.0,2025-02-10,19530.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,12600.0
+1902,S019,P004,5.0,2025-03-24,9400.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,175000.0
+1904,S019,P013,1.0,2025-03-26,5442.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,4500.0
+1905,S019,P004,9.0,2025-03-19,79632.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,315000.0
+1906,S019,P004,7.0,2025-02-07,9758.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,245000.0
+1907,S019,P013,4.0,2025-03-05,27288.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,18000.0
+1908,S019,P002,4.0,2025-03-05,6652.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Surat,Surat,West,112000.0
+1909,S019,P009,1.0,2025-02-16,5685.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Surat,Surat,West,4500.0
+1910,S019,P003,7.0,2025-03-14,51765.0,Boat Wireless Headphones,Accessories,2500,RetailMart Surat,Surat,West,17500.0
+1911,S019,P006,9.0,2025-03-29,29970.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,16200.0
+1912,S019,P013,8.0,2025-01-10,6184.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,36000.0
+1913,S019,P010,2.0,2025-01-02,9590.0,Sony Digital Camera,Electronics,42000,RetailMart Surat,Surat,West,84000.0
+1914,S019,P004,1.0,2025-01-08,7020.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,35000.0
+1915,S019,P009,5.0,2025-03-22,43545.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Surat,Surat,West,22500.0
+1916,S019,P013,7.0,2025-02-24,49630.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,31500.0
+1917,S019,P002,9.0,2025-03-10,27009.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Surat,Surat,West,252000.0
+1918,S019,P005,2.0,2025-02-09,3588.0,Lenovo Tablet,Electronics,22000,RetailMart Surat,Surat,West,44000.0
+1919,S019,P009,4.0,2025-01-20,37152.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Surat,Surat,West,18000.0
+1920,S019,P006,7.0,2025-03-17,11081.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,12600.0
+1921,S019,P005,7.0,2025-01-31,10136.0,Lenovo Tablet,Electronics,22000,RetailMart Surat,Surat,West,154000.0
+1922,S019,P004,2.0,2025-02-25,4800.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,70000.0
+1923,S019,P008,10.0,2025-03-19,14010.0,Canon Inkjet Printer,Electronics,8500,RetailMart Surat,Surat,West,85000.0
+1924,S019,P005,3.0,2025-01-16,2121.0,Lenovo Tablet,Electronics,22000,RetailMart Surat,Surat,West,66000.0
+1925,S019,P012,3.0,2025-03-31,2055.0,SanDisk Pendrive 64GB,Storage,800,RetailMart Surat,Surat,West,2400.0
+1926,S019,P003,8.0,2025-02-14,72544.0,Boat Wireless Headphones,Accessories,2500,RetailMart Surat,Surat,West,20000.0
+1927,S019,P009,5.0,2025-01-22,32960.0,JBL Bluetooth Speaker,Accessories,4500,RetailMart Surat,Surat,West,22500.0
+1928,S019,P003,5.0,2025-01-16,4900.0,Boat Wireless Headphones,Accessories,2500,RetailMart Surat,Surat,West,12500.0
+1929,S019,P006,7.0,2025-02-04,63574.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,12600.0
+1930,S019,P002,5.0,2025-03-15,8810.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Surat,Surat,West,140000.0
+1931,S019,P008,8.0,2025-03-07,51200.0,Canon Inkjet Printer,Electronics,8500,RetailMart Surat,Surat,West,68000.0
+1932,S019,P001,8.0,2025-03-14,25872.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Surat,Surat,West,440000.0
+1933,S019,P006,3.0,2025-02-02,6555.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,5400.0
+1934,S019,P015,10.0,2025-03-28,23890.0,Epson Scanner,Electronics,7500,RetailMart Surat,Surat,West,75000.0
+1935,S019,P004,9.0,2025-01-01,10989.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,315000.0
+1936,S019,P014,0.0,2025-02-01,1253.0,Acer Gaming Monitor,Electronics,18000,RetailMart Surat,Surat,West,0.0
+1937,S019,P008,6.0,2025-02-19,17748.0,Canon Inkjet Printer,Electronics,8500,RetailMart Surat,Surat,West,51000.0
+1938,S019,P003,1.0,2025-03-12,7370.0,Boat Wireless Headphones,Accessories,2500,RetailMart Surat,Surat,West,2500.0
+1939,S019,P004,6.0,2025-02-01,43914.0,Apple Smart Watch,Wearables,35000,RetailMart Surat,Surat,West,210000.0
+1940,S019,P015,0.0,2025-02-04,10656.0,Epson Scanner,Electronics,7500,RetailMart Surat,Surat,West,0.0
+1941,S019,P010,6.0,2025-01-16,52350.0,Sony Digital Camera,Electronics,42000,RetailMart Surat,Surat,West,252000.0
+1942,S019,P011,1.0,2025-01-23,4156.0,Mi Power Bank,Accessories,1500,RetailMart Surat,Surat,West,1500.0
+1943,S019,P013,9.0,2025-01-06,63612.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,40500.0
+1944,S019,P002,8.0,2025-02-06,44720.0,Samsung Galaxy Smartphone,Electronics,28000,RetailMart Surat,Surat,West,224000.0
+1945,S019,P006,2.0,2025-03-12,15966.0,Logitech Keyboard,Accessories,1800,RetailMart Surat,Surat,West,3600.0
+1946,S019,P001,6.0,2025-01-26,31662.0,Dell Inspiron Laptop,Electronics,55000,RetailMart Surat,Surat,West,330000.0
+1947,S019,P010,5.0,2025-03-21,22370.0,Sony Digital Camera,Electronics,42000,RetailMart Surat,Surat,West,210000.0
+1948,S019,P008,6.0,2025-03-17,51498.0,Canon Inkjet Printer,Electronics,8500,RetailMart Surat,Surat,West,51000.0
+1949,S019,P013,4.0,2025-03-11,18064.0,WD External Hard Disk 1TB,Storage,4500,RetailMart Surat,Surat,West,18000.0
+1950,S019,P003,1.0,2025-02-22,891.0,Boat Wireless Headphones,Accessories,2500,RetailMart Surat,Surat,West,2500.0
+1974,S020,P005,3.0,2025-01-04,21375.0,Lenovo Tablet,Electronics,22000,RetailMart Nagpur,Nagpur,Central,66000.0
+1987,S020,P005,5.0,2025-02-27,14675.0,Lenovo Tablet,Electronics,22000,RetailMart Nagpur,Nagpur,Central,110000.0
+1975,S020,P014,8.0,2025-03-13,76104.0,Acer Gaming Monitor,Electronics,18000,RetailMart Nagpur,Nagpur,Central,144000.0
